@@ -2,21 +2,21 @@
   {
     "label": "4K / Ultra HD",
     "value": "4K",
-    "count": 12
+    "count": 13
   },
   {
     "label": "1080p / Full HD",
     "value": "1080p",
-    "count": 3516
+    "count": 3619
   },
   {
     "label": "720p / HD",
     "value": "720p",
-    "count": 2588
+    "count": 2651
   },
   {
     "label": "Unknown Quality",
     "value": "Unknown",
-    "count": 1180
+    "count": 1385
   }
 ]
