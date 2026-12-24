@@ -1,6 +1,6 @@
 [
   {
-    "id": 7711,
+    "id": 7733,
     "name": "5 minut tishiny (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/5minut_live.jpg",
     "country": "RU",
@@ -14,7 +14,7 @@
     "bandwidth": 2810000
   },
   {
-    "id": 7712,
+    "id": 7734,
     "name": "13T (720p)",
     "logo": "https://i.imgur.com/csBNi2L.png",
     "country": "CL",
@@ -25,10 +25,10 @@
     "url": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5021930
+    "bandwidth": 5598705
   },
   {
-    "id": 7713,
+    "id": 7735,
     "name": "24 Hour Free Movies (720p)",
     "logo": "https://i.imgur.com/iSVnzR1.png",
     "country": "US",
@@ -42,7 +42,7 @@
     "bandwidth": 2400000
   },
   {
-    "id": 7714,
+    "id": 7736,
     "name": "30A TV Classic Movies (720p)",
     "logo": "",
     "country": "US",
@@ -56,7 +56,7 @@
     "bandwidth": 210000
   },
   {
-    "id": 7715,
+    "id": 7737,
     "name": "48 Hours (1080p)",
     "logo": "https://images.pluto.tv/channels/6176f39e709f160007ec61c3/colorLogoPNG.png",
     "country": "US",
@@ -70,7 +70,7 @@
     "bandwidth": 5859480
   },
   {
-    "id": 7716,
+    "id": 7738,
     "name": "&TV International (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png",
     "country": "IN",
@@ -84,7 +84,21 @@
     "bandwidth": 4730000
   },
   {
-    "id": 7717,
+    "id": 7739,
+    "name": "A2 (576p)",
+    "logo": "https://i.imgur.com/NqHla2V.png",
+    "country": "RU",
+    "countryName": "Russia",
+    "flag": "🇷🇺",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://58.147.140.106:8000/play/a0jj/index.m3u8",
+    "premium": false,
+    "resolution": "Unknown",
+    "bandwidth": 1217000
+  },
+  {
+    "id": 7740,
     "name": "ABN Bible Movies Channel (720p)",
     "logo": "https://i.imgur.com/NCqZdaL.png",
     "country": "US",
@@ -98,7 +112,7 @@
     "bandwidth": null
   },
   {
-    "id": 7718,
+    "id": 7741,
     "name": "Action 24 (1080p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/8/88/Action24-logo-small.png",
     "country": "GR",
@@ -109,10 +123,10 @@
     "url": "http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 4584901
+    "bandwidth": 5327618
   },
   {
-    "id": 7719,
+    "id": 7742,
     "name": "Adult Swim Black Jesus (1080p) [Not 24/7;Geo-blocked]",
     "logo": "https://i.imgur.com/QWzEK8i.png",
     "country": "US",
@@ -126,7 +140,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7720,
+    "id": 7743,
     "name": "Adult Swim The Eric Andre Show (1080p) [Not 24/7;Geo-blocked]",
     "logo": "https://i.imgur.com/47za7Yq.png",
     "country": "US",
@@ -140,7 +154,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7721,
+    "id": 7744,
     "name": "Adult Swim Your Pretty Face Is Going To Hell (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/uLoRE4F.png",
     "country": "US",
@@ -154,7 +168,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7722,
+    "id": 7745,
     "name": "Aflam (1080p)",
     "logo": "https://i.imgur.com/cTLj7Yt.png",
     "country": "SA",
@@ -168,7 +182,7 @@
     "bandwidth": 7333040
   },
   {
-    "id": 7723,
+    "id": 7746,
     "name": "Aflam TV (720p)",
     "logo": "https://i.imgur.com/XqQxO9J.png",
     "country": "MA",
@@ -178,11 +192,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8",
     "premium": false,
-    "resolution": "1080p",
-    "bandwidth": 2740000
+    "resolution": "720p",
+    "bandwidth": 1950000
   },
   {
-    "id": 7724,
+    "id": 7747,
     "name": "Afra Film",
     "logo": "",
     "country": "IR",
@@ -196,7 +210,7 @@
     "bandwidth": null
   },
   {
-    "id": 7725,
+    "id": 7748,
     "name": "Alankar TV (720p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png",
     "country": "IN",
@@ -207,10 +221,10 @@
     "url": "https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2109709
+    "bandwidth": 2452880
   },
   {
-    "id": 7726,
+    "id": 7749,
     "name": "Alfa Dramas (720p)",
     "logo": "https://i.imgur.com/wnVEvRM.png",
     "country": "GR",
@@ -221,10 +235,10 @@
     "url": "https://av.hellasnet.tv/rst/alf/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 4578176
+    "bandwidth": 4414240
   },
   {
-    "id": 7727,
+    "id": 7750,
     "name": "All Reality by WE tv (1080p)",
     "logo": "https://i.imgur.com/HZTz5HJ.png",
     "country": "US",
@@ -238,7 +252,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7728,
+    "id": 7751,
     "name": "All Time Movies (576p)",
     "logo": "https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj",
     "country": "IN",
@@ -252,7 +266,7 @@
     "bandwidth": null
   },
   {
-    "id": 7729,
+    "id": 7752,
     "name": "All Weddings WE tv (1080p)",
     "logo": "https://i.imgur.com/OjLCew5.png",
     "country": "US",
@@ -266,7 +280,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7730,
+    "id": 7753,
     "name": "Allo Cine (1080p)",
     "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Allo%20Cine.jpeg",
     "country": "CM",
@@ -280,7 +294,7 @@
     "bandwidth": 4061200
   },
   {
-    "id": 7731,
+    "id": 7754,
     "name": "Always Funny Videos (720p)",
     "logo": "https://i.imgur.com/vfdN5Xl.png",
     "country": "US",
@@ -294,7 +308,7 @@
     "bandwidth": 3193687
   },
   {
-    "id": 7732,
+    "id": 7755,
     "name": "AMC Europe Bulgary",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "UK",
@@ -308,7 +322,7 @@
     "bandwidth": null
   },
   {
-    "id": 7733,
+    "id": 7756,
     "name": "AMC Europe Czech Republic",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "UK",
@@ -322,7 +336,7 @@
     "bandwidth": null
   },
   {
-    "id": 7734,
+    "id": 7757,
     "name": "AMC Europe Hungary",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "UK",
@@ -336,7 +350,7 @@
     "bandwidth": null
   },
   {
-    "id": 7735,
+    "id": 7758,
     "name": "AMC Europe Poland (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "UK",
@@ -347,10 +361,10 @@
     "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 7530000
+    "bandwidth": 7540000
   },
   {
-    "id": 7736,
+    "id": 7759,
     "name": "AMC Europe Spain (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "UK",
@@ -360,11 +374,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
     "premium": false,
-    "resolution": "720p",
-    "bandwidth": null
+    "resolution": "1080p",
+    "bandwidth": 4480000
   },
   {
-    "id": 7737,
+    "id": 7760,
     "name": "AMC Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
     "country": "US",
@@ -375,10 +389,10 @@
     "url": "http://138.121.15.230:9002/AMC/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1840000
+    "bandwidth": 2510000
   },
   {
-    "id": 7738,
+    "id": 7761,
     "name": "AMC Series Latin America (1080p)",
     "logo": "https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png",
     "country": "US",
@@ -389,10 +403,10 @@
     "url": "http://45.171.64.30:6060/play/a005/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1401000
+    "bandwidth": 1413000
   },
   {
-    "id": 7739,
+    "id": 7762,
     "name": "AMC Thrillers (1080p)",
     "logo": "https://i.imgur.com/EVD0aIt.png",
     "country": "US",
@@ -406,7 +420,21 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7740,
+    "id": 7763,
+    "name": "American Horrors (480p)",
+    "logo": "https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png",
+    "country": "US",
+    "countryName": "United States",
+    "flag": "🇺🇸",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 1237667
+  },
+  {
+    "id": 7764,
     "name": "Aneflix Live (720p)",
     "logo": "https://cdn.pixabay.com/photo/2021/06/26/18/11/live-6366830_960_720.png",
     "country": "US",
@@ -420,7 +448,7 @@
     "bandwidth": null
   },
   {
-    "id": 7741,
+    "id": 7765,
     "name": "Anmol Cinema 2 (576p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA_2/images/LOGO_HD/LOGO_HD_image.png",
     "country": "IN",
@@ -434,7 +462,7 @@
     "bandwidth": null
   },
   {
-    "id": 7742,
+    "id": 7766,
     "name": "Anmol Cinema (576p)",
     "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00260YG8.png?lock=720x540",
     "country": "IN",
@@ -448,7 +476,7 @@
     "bandwidth": null
   },
   {
-    "id": 7743,
+    "id": 7767,
     "name": "ANTENNA 2000s Movies",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png",
     "country": "RU",
@@ -462,7 +490,7 @@
     "bandwidth": null
   },
   {
-    "id": 7744,
+    "id": 7768,
     "name": "ANTENNA Adventure",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/priklyucheniya/picon.png",
     "country": "RU",
@@ -476,7 +504,7 @@
     "bandwidth": null
   },
   {
-    "id": 7745,
+    "id": 7769,
     "name": "ANTENNA Amoral",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/amoral/picon.png",
     "country": "RU",
@@ -490,7 +518,7 @@
     "bandwidth": null
   },
   {
-    "id": 7746,
+    "id": 7770,
     "name": "ANTENNA China & Hong Kong",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png",
     "country": "RU",
@@ -504,7 +532,7 @@
     "bandwidth": null
   },
   {
-    "id": 7747,
+    "id": 7771,
     "name": "ANTENNA Crime",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png",
     "country": "RU",
@@ -518,7 +546,7 @@
     "bandwidth": null
   },
   {
-    "id": 7748,
+    "id": 7772,
     "name": "ANTENNA Detective",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detektivy/picon.png",
     "country": "RU",
@@ -532,7 +560,7 @@
     "bandwidth": null
   },
   {
-    "id": 7749,
+    "id": 7773,
     "name": "ANTENNA Disaster Movies",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/katastrofy/picon.png",
     "country": "RU",
@@ -546,7 +574,7 @@
     "bandwidth": null
   },
   {
-    "id": 7750,
+    "id": 7774,
     "name": "ANTENNA Epics & Legends",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/epos/picon.png",
     "country": "RU",
@@ -560,7 +588,7 @@
     "bandwidth": null
   },
   {
-    "id": 7751,
+    "id": 7775,
     "name": "ANTENNA Fantasy",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/fentezi/picon.png",
     "country": "RU",
@@ -574,7 +602,7 @@
     "bandwidth": null
   },
   {
-    "id": 7752,
+    "id": 7776,
     "name": "ANTENNA German Cinema",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/nemeckoe/picon.png",
     "country": "RU",
@@ -588,7 +616,7 @@
     "bandwidth": null
   },
   {
-    "id": 7753,
+    "id": 7777,
     "name": "ANTENNA History Movies",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/istoriya/picon.png",
     "country": "RU",
@@ -602,7 +630,7 @@
     "bandwidth": null
   },
   {
-    "id": 7754,
+    "id": 7778,
     "name": "ANTENNA Horror",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png",
     "country": "RU",
@@ -616,7 +644,7 @@
     "bandwidth": null
   },
   {
-    "id": 7755,
+    "id": 7779,
     "name": "ANTENNA Korean Cinema",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/koreyskoe/picon.png",
     "country": "RU",
@@ -630,7 +658,7 @@
     "bandwidth": null
   },
   {
-    "id": 7756,
+    "id": 7780,
     "name": "ANTENNA Mafia & Gangsters",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mafiya/picon.png",
     "country": "RU",
@@ -644,7 +672,7 @@
     "bandwidth": null
   },
   {
-    "id": 7757,
+    "id": 7781,
     "name": "ANTENNA Martial Arts",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png",
     "country": "RU",
@@ -658,7 +686,7 @@
     "bandwidth": null
   },
   {
-    "id": 7758,
+    "id": 7782,
     "name": "ANTENNA Monsters & Zombies",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/monstry/picon.png",
     "country": "RU",
@@ -672,7 +700,7 @@
     "bandwidth": null
   },
   {
-    "id": 7759,
+    "id": 7783,
     "name": "ANTENNA New Releases",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/novinki/picon.png",
     "country": "RU",
@@ -686,7 +714,7 @@
     "bandwidth": null
   },
   {
-    "id": 7760,
+    "id": 7784,
     "name": "ANTENNA War",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/voennye/picon.png",
     "country": "RU",
@@ -700,7 +728,7 @@
     "bandwidth": null
   },
   {
-    "id": 7761,
+    "id": 7785,
     "name": "ANTENNA Westerns",
     "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
     "country": "RU",
@@ -714,7 +742,7 @@
     "bandwidth": null
   },
   {
-    "id": 7762,
+    "id": 7786,
     "name": "Antiques Roadshow UK (1080p)",
     "logo": "https://i.imgur.com/rKWLv48.png",
     "country": "US",
@@ -728,7 +756,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7763,
+    "id": 7787,
     "name": "Are We There Yet? (1080p)",
     "logo": "https://i.imgur.com/3BJQiHP.png",
     "country": "US",
@@ -742,7 +770,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7764,
+    "id": 7788,
     "name": "ARTFLIX Movie Classics (720p)",
     "logo": "https://i.imgur.com/5pOZQB4.png",
     "country": "US",
@@ -756,7 +784,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 7765,
+    "id": 7789,
     "name": "Asianet Movies (396p)",
     "logo": "https://i.imgur.com/cps67hs.png",
     "country": "IN",
@@ -770,7 +798,7 @@
     "bandwidth": null
   },
   {
-    "id": 7766,
+    "id": 7790,
     "name": "At Home with Family Handyman (720p)",
     "logo": "https://i.imgur.com/WfKlGbX.png",
     "country": "US",
@@ -784,7 +812,7 @@
     "bandwidth": 3193687
   },
   {
-    "id": 7767,
+    "id": 7791,
     "name": "Atrescine (1080i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",
     "country": "ES",
@@ -795,10 +823,10 @@
     "url": "http://138.59.177.78:9999/play/a0fv/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2927000
+    "bandwidth": 3053000
   },
   {
-    "id": 7768,
+    "id": 7792,
     "name": "Atreseries Internacional (1080i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png",
     "country": "ES",
@@ -809,10 +837,24 @@
     "url": "http://45.5.117.57:8999/play/a0gk/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1775000
+    "bandwidth": 1832000
   },
   {
-    "id": 7769,
+    "id": 7793,
+    "name": "Aurora Media Films (720p)",
+    "logo": "https://i.imgur.com/DVC5w6H.png",
+    "country": "GT",
+    "countryName": "Guatemala",
+    "flag": "🇬🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": null
+  },
+  {
+    "id": 7794,
     "name": "AVA Series",
     "logo": "https://i.imgur.com/8AfAfZE.png",
     "country": "IR",
@@ -826,7 +868,7 @@
     "bandwidth": null
   },
   {
-    "id": 7770,
+    "id": 7795,
     "name": "AVI Rewind (1080p)",
     "logo": "https://zplay.cl/LogosV2/AVIREWINDS_NEW.png",
     "country": "US",
@@ -837,10 +879,10 @@
     "url": "http://45.70.201.81:8000/play/a010/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5542000
+    "bandwidth": 6344000
   },
   {
-    "id": 7771,
+    "id": 7796,
     "name": "AWTV (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/2tdMyef.png",
     "country": "BR",
@@ -854,7 +896,7 @@
     "bandwidth": null
   },
   {
-    "id": 7772,
+    "id": 7797,
     "name": "AXN (Brazil) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "BR",
@@ -865,10 +907,10 @@
     "url": "http://170.83.16.50/AXN/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3600000
+    "bandwidth": 3530000
   },
   {
-    "id": 7773,
+    "id": 7798,
     "name": "AXN (Spain) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "ES",
@@ -879,10 +921,10 @@
     "url": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 4150000
+    "bandwidth": 4300000
   },
   {
-    "id": 7774,
+    "id": 7799,
     "name": "AXN Asia Vietnam (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "SG",
@@ -896,7 +938,7 @@
     "bandwidth": null
   },
   {
-    "id": 7775,
+    "id": 7800,
     "name": "AXN Black (United States) Czech Republic",
     "logo": "https://i.imgur.com/Peo1QiZ.png",
     "country": "US",
@@ -910,7 +952,7 @@
     "bandwidth": null
   },
   {
-    "id": 7776,
+    "id": 7801,
     "name": "AXN CEE",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "ES",
@@ -924,7 +966,7 @@
     "bandwidth": null
   },
   {
-    "id": 7777,
+    "id": 7802,
     "name": "AXN CEE Czech Republic",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "ES",
@@ -938,7 +980,7 @@
     "bandwidth": null
   },
   {
-    "id": 7778,
+    "id": 7803,
     "name": "AXN Crime",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8c/AXN_Crime_%282026%29.svg/revision/latest?cb=20261217110017",
     "country": "US",
@@ -952,7 +994,7 @@
     "bandwidth": null
   },
   {
-    "id": 7779,
+    "id": 7804,
     "name": "AXN Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "US",
@@ -963,10 +1005,10 @@
     "url": "http://138.121.15.230:9002/AXN/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2650000
+    "bandwidth": 1740000
   },
   {
-    "id": 7780,
+    "id": 7805,
     "name": "AXN Latin America Andes (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "US",
@@ -977,10 +1019,10 @@
     "url": "http://181.78.8.199:8000/play/a0cu/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3012000
+    "bandwidth": 2877000
   },
   {
-    "id": 7781,
+    "id": 7806,
     "name": "AXN Latin America South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
     "country": "US",
@@ -994,7 +1036,7 @@
     "bandwidth": null
   },
   {
-    "id": 7782,
+    "id": 7807,
     "name": "AXN Movies (720p)",
     "logo": "https://i.imgur.com/tJQckal.png",
     "country": "PT",
@@ -1008,7 +1050,7 @@
     "bandwidth": 3240000
   },
   {
-    "id": 7783,
+    "id": 7808,
     "name": "Az Corazon (720p)",
     "logo": "https://i.imgur.com/KIpSdQC.png",
     "country": "MX",
@@ -1019,10 +1061,10 @@
     "url": "http://200.115.120.1:8000/play/ca020/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1408000
+    "bandwidth": 1325000
   },
   {
-    "id": 7784,
+    "id": 7809,
     "name": "B4U Bhojpuri (1080p)",
     "logo": "https://i.imgur.com/NwOQUDp.png",
     "country": "IN",
@@ -1036,7 +1078,7 @@
     "bandwidth": 5288800
   },
   {
-    "id": 7785,
+    "id": 7810,
     "name": "Bab Al Hara (1080p)",
     "logo": "https://i.imgur.com/QtlnZbq.png",
     "country": "SA",
@@ -1050,7 +1092,7 @@
     "bandwidth": 7333040
   },
   {
-    "id": 7786,
+    "id": 7811,
     "name": "Balabol (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/balabol_vse.jpg",
     "country": "RU",
@@ -1061,10 +1103,10 @@
     "url": "https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2800000
+    "bandwidth": 2810000
   },
   {
-    "id": 7787,
+    "id": 7812,
     "name": "BBC Drama (1080p)",
     "logo": "https://i.imgur.com/HctHhLL.png",
     "country": "UK",
@@ -1078,7 +1120,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7788,
+    "id": 7813,
     "name": "BBC Drama US (1080p)",
     "logo": "https://i.imgur.com/HctHhLL.png",
     "country": "UK",
@@ -1092,7 +1134,7 @@
     "bandwidth": 4909291
   },
   {
-    "id": 7789,
+    "id": 7814,
     "name": "beIN Drama 1 (720p)",
     "logo": "https://i.imgur.com/d6AGFro.png",
     "country": "QA",
@@ -1103,10 +1145,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 2590000
+    "bandwidth": 2200000
   },
   {
-    "id": 7790,
+    "id": 7815,
     "name": "beIN Movies 1 Premiere (720p)",
     "logo": "https://i.imgur.com/SmAq8yM.png",
     "country": "QA",
@@ -1117,10 +1159,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 5560000
+    "bandwidth": 5230000
   },
   {
-    "id": 7791,
+    "id": 7816,
     "name": "beIN Movies 2 Action (720p)",
     "logo": "https://i.imgur.com/jMGd93V.png",
     "country": "QA",
@@ -1131,10 +1173,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 5880000
+    "bandwidth": 5030000
   },
   {
-    "id": 7792,
+    "id": 7817,
     "name": "beIN Movies 3 Drama (720p)",
     "logo": "https://i.imgur.com/STmIWSa.png",
     "country": "QA",
@@ -1145,10 +1187,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 5440000
+    "bandwidth": 5540000
   },
   {
-    "id": 7793,
+    "id": 7818,
     "name": "beIN Movies 4 Family (720p)",
     "logo": "https://i.imgur.com/CjFA3mj.png",
     "country": "QA",
@@ -1159,10 +1201,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 5310000
+    "bandwidth": 5550000
   },
   {
-    "id": 7794,
+    "id": 7819,
     "name": "beIN Series 1 (720p)",
     "logo": "https://i.imgur.com/nCkbPOD.png",
     "country": "QA",
@@ -1173,10 +1215,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 2130000
+    "bandwidth": 2520000
   },
   {
-    "id": 7795,
+    "id": 7820,
     "name": "beIN Series 2 (720p)",
     "logo": "https://i.imgur.com/c0B8bmf.png",
     "country": "QA",
@@ -1187,10 +1229,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 2530000
+    "bandwidth": 2190000
   },
   {
-    "id": 7796,
+    "id": 7821,
     "name": "Bhojpuri Cinema (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png",
     "country": "IN",
@@ -1204,7 +1246,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 7797,
+    "id": 7822,
     "name": "Bollygold (1080p)",
     "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png",
     "country": "IN",
@@ -1218,7 +1260,7 @@
     "bandwidth": null
   },
   {
-    "id": 7798,
+    "id": 7823,
     "name": "Bollywood Classic Romania (576p)",
     "logo": "https://i.imgur.com/ugPo6ca.png",
     "country": "RO",
@@ -1232,7 +1274,7 @@
     "bandwidth": null
   },
   {
-    "id": 7799,
+    "id": 7824,
     "name": "Bollywood HD Russia (576p)",
     "logo": "https://i.imgur.com/scDKOLS.png",
     "country": "RO",
@@ -1246,7 +1288,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 7800,
+    "id": 7825,
     "name": "Boreal (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/KSquHTG.png",
     "country": "DO",
@@ -1260,7 +1302,7 @@
     "bandwidth": null
   },
   {
-    "id": 7801,
+    "id": 7826,
     "name": "Box Hits (720p)",
     "logo": "https://i.imgur.com/kL9ubfw.png",
     "country": "VN",
@@ -1274,7 +1316,7 @@
     "bandwidth": null
   },
   {
-    "id": 7802,
+    "id": 7827,
     "name": "bTV Action",
     "logo": "https://i.imgur.com/hGUXHuT.png",
     "country": "BG",
@@ -1288,7 +1330,7 @@
     "bandwidth": null
   },
   {
-    "id": 7803,
+    "id": 7828,
     "name": "bTV Cinema",
     "logo": "https://i.imgur.com/uV81rS4.png",
     "country": "BG",
@@ -1302,7 +1344,7 @@
     "bandwidth": null
   },
   {
-    "id": 7804,
+    "id": 7829,
     "name": "bTV Lady",
     "logo": "https://i.imgur.com/rXBPJ1e.png",
     "country": "BG",
@@ -1316,7 +1358,7 @@
     "bandwidth": null
   },
   {
-    "id": 7805,
+    "id": 7830,
     "name": "Cafe Film",
     "logo": "",
     "country": "IR",
@@ -1330,7 +1372,7 @@
     "bandwidth": null
   },
   {
-    "id": 7806,
+    "id": 7831,
     "name": "Canal 12 Web",
     "logo": "https://i.imgur.com/VYcTRbd.png",
     "country": "AR",
@@ -1344,7 +1386,7 @@
     "bandwidth": null
   },
   {
-    "id": 7807,
+    "id": 7832,
     "name": "Canal Cine Dios",
     "logo": "https://i.imgur.com/S4xqZgV.png",
     "country": "CO",
@@ -1358,7 +1400,7 @@
     "bandwidth": 1
   },
   {
-    "id": 7808,
+    "id": 7833,
     "name": "Canal Hollywood (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/HWD_logo.svg/960px-HWD_logo.svg.png",
     "country": "ES",
@@ -1369,10 +1411,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5240000
+    "bandwidth": 5150000
   },
   {
-    "id": 7809,
+    "id": 7834,
     "name": "Canal+ Box Office (1080p)",
     "logo": "https://i.imgur.com/RPZFpcH.png",
     "country": "FR",
@@ -1383,10 +1425,10 @@
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 3820000
+    "bandwidth": 5650000
   },
   {
-    "id": 7810,
+    "id": 7835,
     "name": "CBC Drama (1080p)",
     "logo": "https://i.imgur.com/I8YdakH.png",
     "country": "EG",
@@ -1397,10 +1439,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 1180000
+    "bandwidth": 1200000
   },
   {
-    "id": 7811,
+    "id": 7836,
     "name": "CCTV-6 HD (1080p)",
     "logo": "https://i.imgur.com/rFiaef7.png",
     "country": "CN",
@@ -1414,7 +1456,7 @@
     "bandwidth": null
   },
   {
-    "id": 7812,
+    "id": 7837,
     "name": "CCTV-Storm Theater (1080p)",
     "logo": "https://i.imgur.com/rEttkKm.png",
     "country": "CN",
@@ -1428,7 +1470,7 @@
     "bandwidth": null
   },
   {
-    "id": 7813,
+    "id": 7838,
     "name": "CCTV-The First Theater (1080p)",
     "logo": "https://i.imgur.com/eFxD3hq.png",
     "country": "CN",
@@ -1442,7 +1484,7 @@
     "bandwidth": null
   },
   {
-    "id": 7814,
+    "id": 7839,
     "name": "Celebrity Name Game (1080p) [Geo-blocked]",
     "logo": "https://provider-static.plex.tv/epg/cms/production/773232e1-5c36-490b-922e-e5be8ec12eb2/celebrityd5796a3e14bf45513f7b3071b90d030.png",
     "country": "US",
@@ -1456,7 +1498,7 @@
     "bandwidth": 8048040
   },
   {
-    "id": 7815,
+    "id": 7840,
     "name": "Charge! (1080p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/",
     "country": "US",
@@ -1470,7 +1512,7 @@
     "bandwidth": 6074349
   },
   {
-    "id": 7816,
+    "id": 7841,
     "name": "Choppertown (720p)",
     "logo": "https://i.imgur.com/U6cu5Ms.png",
     "country": "US",
@@ -1484,7 +1526,7 @@
     "bandwidth": 3193687
   },
   {
-    "id": 7817,
+    "id": 7842,
     "name": "CINDIE TV (1080p)",
     "logo": "https://a.jsrdn.com/hls/23208/cindie-tv/logo_20250225_222520_68.png",
     "country": "BR",
@@ -1498,7 +1540,7 @@
     "bandwidth": 5400000
   },
   {
-    "id": 7818,
+    "id": 7843,
     "name": "Cine Friki (1080p)",
     "logo": "https://i.imgur.com/b3Ospym.png",
     "country": "ES",
@@ -1509,10 +1551,10 @@
     "url": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5005944
+    "bandwidth": 5046840
   },
   {
-    "id": 7819,
+    "id": 7844,
     "name": "Cine Nanar (1080p)",
     "logo": "https://i.imgur.com/YnUZd3W.png",
     "country": "FR",
@@ -1526,7 +1568,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 7820,
+    "id": 7845,
     "name": "Cine Romantico (720p)",
     "logo": "https://i.imgur.com/FUrrDrb.png",
     "country": "US",
@@ -1540,7 +1582,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7821,
+    "id": 7846,
     "name": "Cine Sony (720p)",
     "logo": "https://i.imgur.com/bZWoDTg.png",
     "country": "US",
@@ -1554,7 +1596,7 @@
     "bandwidth": null
   },
   {
-    "id": 7822,
+    "id": 7847,
     "name": "Cine Western (France) (1080p)",
     "logo": "https://i.imgur.com/tteOFkL.png",
     "country": "FR",
@@ -1568,7 +1610,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 7823,
+    "id": 7848,
     "name": "Cine Western (Spain) (1080p)",
     "logo": "https://i.imgur.com/2UROzSc.png",
     "country": "ES",
@@ -1582,7 +1624,7 @@
     "bandwidth": 5055000
   },
   {
-    "id": 7824,
+    "id": 7849,
     "name": "Cine+ Classic (1080p)",
     "logo": "https://i.imgur.com/y2zeLS3.jpeg",
     "country": "FR",
@@ -1596,7 +1638,7 @@
     "bandwidth": null
   },
   {
-    "id": 7825,
+    "id": 7850,
     "name": "Cine+ Emotion (1080p)",
     "logo": "https://i.imgur.com/upYjPvc.jpeg",
     "country": "FR",
@@ -1607,10 +1649,10 @@
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3240000
+    "bandwidth": 1410000
   },
   {
-    "id": 7826,
+    "id": 7851,
     "name": "Cine+ Frisson (1080p)",
     "logo": "https://i.imgur.com/MwFtbnR.jpeg",
     "country": "FR",
@@ -1620,11 +1662,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
     "premium": false,
-    "resolution": "720p",
-    "bandwidth": 3850000
+    "resolution": "1080p",
+    "bandwidth": 3140000
   },
   {
-    "id": 7827,
+    "id": 7852,
     "name": "Cine.Ar (1080p)",
     "logo": "https://i.imgur.com/Iozv4tT.png",
     "country": "AR",
@@ -1635,10 +1677,10 @@
     "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1151000
+    "bandwidth": 1150000
   },
   {
-    "id": 7828,
+    "id": 7853,
     "name": "cine.box",
     "logo": "",
     "country": "BG",
@@ -1652,7 +1694,7 @@
     "bandwidth": null
   },
   {
-    "id": 7829,
+    "id": 7854,
     "name": "Cinecanal (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
     "country": "US",
@@ -1663,10 +1705,10 @@
     "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2410000
+    "bandwidth": 2480000
   },
   {
-    "id": 7830,
+    "id": 7855,
     "name": "Cinecanal Pacific (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
     "country": "US",
@@ -1677,10 +1719,10 @@
     "url": "http://138.121.15.230:9002/CINECANAL/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1570000
+    "bandwidth": 1310000
   },
   {
-    "id": 7831,
+    "id": 7856,
     "name": "Cinecanal South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
     "country": "US",
@@ -1694,7 +1736,7 @@
     "bandwidth": null
   },
   {
-    "id": 7832,
+    "id": 7857,
     "name": "CineLatino (720p)",
     "logo": "https://i.imgur.com/2V0R0xT.png",
     "country": "MX",
@@ -1705,10 +1747,10 @@
     "url": "http://168.196.127.137:6001/play/a08o/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1080000
+    "bandwidth": 1111000
   },
   {
-    "id": 7833,
+    "id": 7858,
     "name": "Cinema (Mongolia) (1080p)",
     "logo": "https://www.mongolsat.mn/assets/img/channel/914.png",
     "country": "MN",
@@ -1722,7 +1764,7 @@
     "bandwidth": null
   },
   {
-    "id": 7834,
+    "id": 7859,
     "name": "Cinema One Global (720p)",
     "logo": "https://i.imgur.com/zN8mfDR.png",
     "country": "PH",
@@ -1736,7 +1778,7 @@
     "bandwidth": 2810000
   },
   {
-    "id": 7835,
+    "id": 7860,
     "name": "Cinemaraton Plus (1080i)",
     "logo": "https://assets.antenaplay.ro/2026/03/10/RMNdkVBCTNfsogsYqHaB.png",
     "country": "RO",
@@ -1750,7 +1792,7 @@
     "bandwidth": null
   },
   {
-    "id": 7836,
+    "id": 7861,
     "name": "CinemaWorld Vietnam (720p)",
     "logo": "https://i.imgur.com/D2qNVZ7.png",
     "country": "MY",
@@ -1764,7 +1806,7 @@
     "bandwidth": null
   },
   {
-    "id": 7837,
+    "id": 7862,
     "name": "Cinemax 2",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
     "country": "CZ",
@@ -1778,7 +1820,7 @@
     "bandwidth": null
   },
   {
-    "id": 7838,
+    "id": 7863,
     "name": "Cinemax 2 Romania (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",
     "country": "CZ",
@@ -1792,7 +1834,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7839,
+    "id": 7864,
     "name": "Cinemax (Czech Republic)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
     "country": "CZ",
@@ -1806,21 +1848,7 @@
     "bandwidth": null
   },
   {
-    "id": 7840,
-    "name": "Cinemax (Czech Republic) Romania (576i)",
-    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
-    "country": "CZ",
-    "countryName": "Czech Republic",
-    "flag": "🇨🇿",
-    "language": "Unknown",
-    "category": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/xmas1/usergendx27y41s0rnd.m3u8",
-    "premium": true,
-    "resolution": "Unknown",
-    "bandwidth": 1890000
-  },
-  {
-    "id": 7841,
+    "id": 7865,
     "name": "Cinemax (United States) West (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",
     "country": "US",
@@ -1831,10 +1859,10 @@
     "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 8900000
+    "bandwidth": 8460000
   },
   {
-    "id": 7842,
+    "id": 7866,
     "name": "Cinemax Asia HD (1080p)",
     "logo": "https://i.imgur.com/c8crJfA.png",
     "country": "SG",
@@ -1848,7 +1876,7 @@
     "bandwidth": null
   },
   {
-    "id": 7843,
+    "id": 7867,
     "name": "Cinemax Asia Vietnam (720p)",
     "logo": "https://i.imgur.com/c8crJfA.png",
     "country": "SG",
@@ -1862,7 +1890,7 @@
     "bandwidth": null
   },
   {
-    "id": 7844,
+    "id": 7868,
     "name": "Cinemax Classics (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png",
     "country": "US",
@@ -1873,10 +1901,10 @@
     "url": "http://23.237.104.106:8080/USA_5STARMAX/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 8420000
+    "bandwidth": 8620000
   },
   {
-    "id": 7845,
+    "id": 7869,
     "name": "Cinemax Hits (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png",
     "country": "US",
@@ -1887,10 +1915,10 @@
     "url": "http://23.237.104.106:8080/USA_MOREMAX/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 3630000
+    "bandwidth": 3710000
   },
   {
-    "id": 7846,
+    "id": 7870,
     "name": "Cinemax Latin America (720p)",
     "logo": "https://i.imgur.com/cZWoJWD.png",
     "country": "US",
@@ -1901,10 +1929,10 @@
     "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 3270000
+    "bandwidth": 3190000
   },
   {
-    "id": 7847,
+    "id": 7871,
     "name": "CineStar 1 Bulgaria",
     "logo": "https://i.imgur.com/t9vVTLH.png",
     "country": "BG",
@@ -1918,7 +1946,7 @@
     "bandwidth": null
   },
   {
-    "id": 7848,
+    "id": 7872,
     "name": "CineStar Action Bulgaria",
     "logo": "https://i.imgur.com/bTf7A9J.png",
     "country": "BG",
@@ -1932,7 +1960,7 @@
     "bandwidth": null
   },
   {
-    "id": 7849,
+    "id": 7873,
     "name": "CineWow (576i)",
     "logo": "https://cdn.gamma.app/tfnglu66dwji8hw/d36b2d5c45a544749b3739d46fb119cc/original/CineWow.png",
     "country": "RO",
@@ -1946,7 +1974,7 @@
     "bandwidth": null
   },
   {
-    "id": 7850,
+    "id": 7874,
     "name": "City Eden KinoAction [Not 24/7]",
     "logo": "https://i.imgur.com/uuzuvD0.png",
     "country": "RU",
@@ -1960,7 +1988,7 @@
     "bandwidth": null
   },
   {
-    "id": 7851,
+    "id": 7875,
     "name": "City Eden KinoArt [Not 24/7]",
     "logo": "https://i.imgur.com/67CWCtz.png",
     "country": "RU",
@@ -1974,7 +2002,7 @@
     "bandwidth": null
   },
   {
-    "id": 7852,
+    "id": 7876,
     "name": "City Eden KinoAsia [Not 24/7]",
     "logo": "https://i.imgur.com/gaket4B.png",
     "country": "RU",
@@ -1988,7 +2016,7 @@
     "bandwidth": null
   },
   {
-    "id": 7853,
+    "id": 7877,
     "name": "City Eden KinoDetektiv [Not 24/7]",
     "logo": "https://i.imgur.com/9rKHwBV.png",
     "country": "RU",
@@ -2002,7 +2030,7 @@
     "bandwidth": null
   },
   {
-    "id": 7854,
+    "id": 7878,
     "name": "City Eden KinoDok [Not 24/7]",
     "logo": "https://i.imgur.com/itRbMX3.png",
     "country": "RU",
@@ -2016,7 +2044,7 @@
     "bandwidth": null
   },
   {
-    "id": 7855,
+    "id": 7879,
     "name": "City Eden KinoDrama [Not 24/7]",
     "logo": "https://i.imgur.com/29ddffh.png",
     "country": "RU",
@@ -2030,7 +2058,7 @@
     "bandwidth": null
   },
   {
-    "id": 7856,
+    "id": 7880,
     "name": "City Eden KinoFantastika [Not 24/7]",
     "logo": "https://i.imgur.com/I64FeIO.png",
     "country": "RU",
@@ -2044,7 +2072,7 @@
     "bandwidth": null
   },
   {
-    "id": 7857,
+    "id": 7881,
     "name": "City Eden KinoKlassika [Not 24/7]",
     "logo": "https://i.imgur.com/0qGCS1S.png",
     "country": "RU",
@@ -2058,7 +2086,7 @@
     "bandwidth": null
   },
   {
-    "id": 7858,
+    "id": 7882,
     "name": "City Eden KinoKomediya [Not 24/7]",
     "logo": "https://i.imgur.com/Aga2XVA.png",
     "country": "RU",
@@ -2072,7 +2100,7 @@
     "bandwidth": null
   },
   {
-    "id": 7859,
+    "id": 7883,
     "name": "City Eden KinoMistika [Not 24/7]",
     "logo": "https://i.imgur.com/s1Pid0K.png",
     "country": "RU",
@@ -2086,7 +2114,21 @@
     "bandwidth": null
   },
   {
-    "id": 7860,
+    "id": 7884,
+    "name": "City Eden TeleNovella [Not 24/7]",
+    "logo": "https://i.imgur.com/mT5liTh.png",
+    "country": "RU",
+    "countryName": "Russia",
+    "flag": "🇷🇺",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "https://cityeden.catcast.tv/content/46209/index.m3u8",
+    "premium": false,
+    "resolution": "Unknown",
+    "bandwidth": null
+  },
+  {
+    "id": 7885,
     "name": "Claro Cinema (1080p)",
     "logo": "https://i.imgur.com/SOLGQxQ.jpg",
     "country": "MX",
@@ -2097,10 +2139,10 @@
     "url": "http://45.171.64.30:6060/play/a039/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1364000
+    "bandwidth": 1348000
   },
   {
-    "id": 7861,
+    "id": 7886,
     "name": "Classique TV (360p)",
     "logo": "https://i.imgur.com/rHxcraT.png",
     "country": "BR",
@@ -2114,7 +2156,7 @@
     "bandwidth": null
   },
   {
-    "id": 7862,
+    "id": 7887,
     "name": "CNBC-e (1080p)",
     "logo": "https://s.cnbce.com/dist/images/logo-nav.png",
     "country": "TR",
@@ -2128,7 +2170,7 @@
     "bandwidth": 2000000
   },
   {
-    "id": 7863,
+    "id": 7888,
     "name": "Cold Case Files (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/mowSfj6.png",
     "country": "US",
@@ -2142,7 +2184,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7864,
+    "id": 7889,
     "name": "CTV Dla Ciebie TV",
     "logo": "https://ukrtvr.org/images/%D0%A1%D1%83%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B5/CTV%20-%20Dla%20Ciebie%20TV.png",
     "country": "EE",
@@ -2153,10 +2195,10 @@
     "url": "http://90.183.52.46:4000/play/a065/index.m3u8",
     "premium": false,
     "resolution": "Unknown",
-    "bandwidth": 3270000
+    "bandwidth": 3052000
   },
   {
-    "id": 7865,
+    "id": 7890,
     "name": "Dark Matter TV (1080p)",
     "logo": "https://i.imgur.com/9K8T3ND.png",
     "country": "US",
@@ -2170,7 +2212,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7866,
+    "id": 7891,
     "name": "De Pelicula Latin America (1080p)",
     "logo": "https://i.imgur.com/aksM8pa.png",
     "country": "MX",
@@ -2181,10 +2223,10 @@
     "url": "http://15.204.196.147:22880/RECEPCION-DPELICULA-LATAM-FHD/video.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5290000
+    "bandwidth": 5420000
   },
   {
-    "id": 7867,
+    "id": 7892,
     "name": "De Pelicula Plus (1080p)",
     "logo": "https://i.imgur.com/MMhSmDK.png",
     "country": "MX",
@@ -2195,10 +2237,10 @@
     "url": "http://200.115.120.1:8000/play/ca030/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 4264000
+    "bandwidth": 5772000
   },
   {
-    "id": 7868,
+    "id": 7893,
     "name": "Deal or No Deal (1080p)",
     "logo": "https://i.imgur.com/lZvNXA1.png",
     "country": "US",
@@ -2212,7 +2254,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7869,
+    "id": 7894,
     "name": "Designated Survivor (1080p) [Geo-blocked]",
     "logo": "https://provider-static.plex.tv/epg/cms/production/6f31f52b-2b65-49eb-91e5-52e07edd1927/DesignatedSurvivor_Plex_1500x1000_Logo_Dark.png",
     "country": "US",
@@ -2226,7 +2268,7 @@
     "bandwidth": 8048040
   },
   {
-    "id": 7870,
+    "id": 7895,
     "name": "Diema",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b2/Diema.png/revision/latest?cb=20170315162656",
     "country": "BG",
@@ -2240,7 +2282,7 @@
     "bandwidth": null
   },
   {
-    "id": 7871,
+    "id": 7896,
     "name": "DMC Drama (1080p)",
     "logo": "https://i.imgur.com/OOXylJI.png",
     "country": "EG",
@@ -2251,10 +2293,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1210000
+    "bandwidth": 1220000
   },
   {
-    "id": 7872,
+    "id": 7897,
     "name": "Doctor Who Classic (1080p)",
     "logo": "https://i.imgur.com/JIqJQQM.png",
     "country": "US",
@@ -2268,7 +2310,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7873,
+    "id": 7898,
     "name": "Dog the Bounty Hunter UK (1080p)",
     "logo": "https://i.imgur.com/lMICupK.png",
     "country": "US",
@@ -2282,7 +2324,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7874,
+    "id": 7899,
     "name": "Dog Whisperer (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/tgWypVJ.png",
     "country": "US",
@@ -2296,7 +2338,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7875,
+    "id": 7900,
     "name": "Don't Tell The Bride (1080p)",
     "logo": "https://i.imgur.com/h0bc3Fa.png",
     "country": "UK",
@@ -2310,7 +2352,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7876,
+    "id": 7901,
     "name": "Dorama (576p)",
     "logo": "https://i.imgur.com/ZH5LuXU.png",
     "country": "RU",
@@ -2324,7 +2366,7 @@
     "bandwidth": null
   },
   {
-    "id": 7877,
+    "id": 7902,
     "name": "Duck Dynasty (1080p)",
     "logo": "https://i.imgur.com/vMcSlwm.png",
     "country": "US",
@@ -2338,7 +2380,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7878,
+    "id": 7903,
     "name": "DUST (1080p)",
     "logo": "https://i.imgur.com/FxYhME9.png",
     "country": "US",
@@ -2352,7 +2394,7 @@
     "bandwidth": 4909291
   },
   {
-    "id": 7879,
+    "id": 7904,
     "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
     "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
     "country": "US",
@@ -2366,7 +2408,7 @@
     "bandwidth": 8048040
   },
   {
-    "id": 7880,
+    "id": 7905,
     "name": "EBS Cinema (720p)",
     "logo": "https://i.imgur.com/fewPTFE.png",
     "country": "US",
@@ -2377,10 +2419,10 @@
     "url": "https://rpn.bozztv.com/ebstv/ebscinema/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1480000
+    "bandwidth": 1530000
   },
   {
-    "id": 7881,
+    "id": 7906,
     "name": "Emotion L (1080p)",
     "logo": "https://i.imgur.com/MP34aaj.png",
     "country": "FR",
@@ -2394,21 +2436,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 7882,
-    "name": "Epic Bhojpuri (576p)",
-    "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
-    "country": "IN",
-    "countryName": "India",
-    "flag": "🇮🇳",
-    "language": "Unknown",
-    "category": "Movies",
-    "url": "https://fta.ektv.in/live/467/master.m3u8",
-    "premium": false,
-    "resolution": "1080p",
-    "bandwidth": 4073551
-  },
-  {
-    "id": 7883,
+    "id": 7907,
     "name": "Epic Bhojpuri Digital (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
     "country": "IN",
@@ -2422,7 +2450,7 @@
     "bandwidth": 4000000
   },
   {
-    "id": 7884,
+    "id": 7908,
     "name": "ETV Cinema HD (1080p)",
     "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
     "country": "IN",
@@ -2436,7 +2464,7 @@
     "bandwidth": 3215722
   },
   {
-    "id": 7885,
+    "id": 7909,
     "name": "Fear Factor (1080p)",
     "logo": "https://i.imgur.com/CIYnLWz.png",
     "country": "US",
@@ -2450,7 +2478,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7886,
+    "id": 7910,
     "name": "Film4",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958",
     "country": "HU",
@@ -2464,7 +2492,7 @@
     "bandwidth": null
   },
   {
-    "id": 7887,
+    "id": 7911,
     "name": "Film & Arts (1080p)",
     "logo": "https://i.imgur.com/ukdmEKD.png",
     "country": "AR",
@@ -2475,10 +2503,10 @@
     "url": "http://200.115.120.1:8000/play/ca131/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 3350000
+    "bandwidth": 1391000
   },
   {
-    "id": 7888,
+    "id": 7912,
     "name": "Film Cafe",
     "logo": "https://i.imgur.com/jaKRnzU.png",
     "country": "HU",
@@ -2492,7 +2520,7 @@
     "bandwidth": null
   },
   {
-    "id": 7889,
+    "id": 7913,
     "name": "Film Cafe Romania (576i)",
     "logo": "https://i.imgur.com/jaKRnzU.png",
     "country": "HU",
@@ -2506,7 +2534,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7890,
+    "id": 7914,
     "name": "Film Now (576i)",
     "logo": "https://i.imgur.com/sSoRvGz.png",
     "country": "RO",
@@ -2520,7 +2548,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7891,
+    "id": 7915,
     "name": "Film+ (Czech Republic)",
     "logo": "https://i.imgur.com/OBYuY3S.png",
     "country": "CZ",
@@ -2534,7 +2562,7 @@
     "bandwidth": null
   },
   {
-    "id": 7892,
+    "id": 7916,
     "name": "Film+ (Hungary)",
     "logo": "https://i.imgur.com/OWqzJyy.png",
     "country": "HU",
@@ -2548,7 +2576,7 @@
     "bandwidth": null
   },
   {
-    "id": 7893,
+    "id": 7917,
     "name": "FILMBOX+ Comedy Czechia",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
     "country": "PL",
@@ -2562,7 +2590,7 @@
     "bandwidth": null
   },
   {
-    "id": 7894,
+    "id": 7918,
     "name": "FILMBOX+ Comedy Magyar (576p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
     "country": "PL",
@@ -2576,7 +2604,7 @@
     "bandwidth": null
   },
   {
-    "id": 7895,
+    "id": 7919,
     "name": "FILMBOX+ Comedy Romania",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bcomedy.png",
     "country": "PL",
@@ -2590,7 +2618,7 @@
     "bandwidth": null
   },
   {
-    "id": 7896,
+    "id": 7920,
     "name": "FILMBOX+ Emotion Adria (720p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
     "country": "PL",
@@ -2604,7 +2632,7 @@
     "bandwidth": 2223600
   },
   {
-    "id": 7897,
+    "id": 7921,
     "name": "FILMBOX+ Emotion Bulgaria",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
     "country": "PL",
@@ -2618,7 +2646,7 @@
     "bandwidth": null
   },
   {
-    "id": 7898,
+    "id": 7922,
     "name": "FILMBOX+ Emotion Czechia",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
     "country": "PL",
@@ -2632,7 +2660,7 @@
     "bandwidth": null
   },
   {
-    "id": 7899,
+    "id": 7923,
     "name": "FILMBOX+ Emotion Hungary (1080p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bemotion.png",
     "country": "PL",
@@ -2646,7 +2674,7 @@
     "bandwidth": null
   },
   {
-    "id": 7900,
+    "id": 7924,
     "name": "FILMBOX+ Festival",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
     "country": "PL",
@@ -2660,7 +2688,7 @@
     "bandwidth": null
   },
   {
-    "id": 7901,
+    "id": 7925,
     "name": "FILMBOX+ Festival HD (1080p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png",
     "country": "PL",
@@ -2674,7 +2702,7 @@
     "bandwidth": null
   },
   {
-    "id": 7902,
+    "id": 7926,
     "name": "FILMBOX+ Hits",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "PL",
@@ -2685,10 +2713,10 @@
     "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_premium_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5370000
+    "bandwidth": 5380000
   },
   {
-    "id": 7903,
+    "id": 7927,
     "name": "FILMBOX+ Hits Adria (720p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "PL",
@@ -2702,7 +2730,7 @@
     "bandwidth": 2223600
   },
   {
-    "id": 7904,
+    "id": 7928,
     "name": "FILMBOX+ Hits Czechia",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "PL",
@@ -2716,7 +2744,7 @@
     "bandwidth": null
   },
   {
-    "id": 7905,
+    "id": 7929,
     "name": "FILMBOX+ Hits Hungary",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "PL",
@@ -2730,7 +2758,7 @@
     "bandwidth": null
   },
   {
-    "id": 7906,
+    "id": 7930,
     "name": "FILMBOX+ Hits Romania (576p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png",
     "country": "PL",
@@ -2744,7 +2772,7 @@
     "bandwidth": null
   },
   {
-    "id": 7907,
+    "id": 7931,
     "name": "FILMBOX+ Love & Crime",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
     "country": "PL",
@@ -2758,7 +2786,7 @@
     "bandwidth": null
   },
   {
-    "id": 7908,
+    "id": 7932,
     "name": "FILMBOX+ Love & Crime Adria (720p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
     "country": "PL",
@@ -2772,7 +2800,7 @@
     "bandwidth": 2223600
   },
   {
-    "id": 7909,
+    "id": 7933,
     "name": "FILMBOX+ Love & Crime Bulgaria",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
     "country": "PL",
@@ -2786,7 +2814,7 @@
     "bandwidth": null
   },
   {
-    "id": 7910,
+    "id": 7934,
     "name": "FILMBOX+ Love & Crime Magyar",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
     "country": "PL",
@@ -2800,7 +2828,7 @@
     "bandwidth": null
   },
   {
-    "id": 7911,
+    "id": 7935,
     "name": "FILMBOX+ Love & Crime Romania",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png",
     "country": "PL",
@@ -2814,7 +2842,7 @@
     "bandwidth": null
   },
   {
-    "id": 7912,
+    "id": 7936,
     "name": "FILMBOX+ One (1080p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "country": "PL",
@@ -2825,10 +2853,10 @@
     "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5370000
+    "bandwidth": 5360000
   },
   {
-    "id": 7913,
+    "id": 7937,
     "name": "FILMBOX+ One Bulgaria",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "country": "PL",
@@ -2842,7 +2870,7 @@
     "bandwidth": null
   },
   {
-    "id": 7914,
+    "id": 7938,
     "name": "FILMBOX+ One Czechia",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "country": "PL",
@@ -2856,7 +2884,7 @@
     "bandwidth": null
   },
   {
-    "id": 7915,
+    "id": 7939,
     "name": "FILMBOX+ One Magyar",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "country": "PL",
@@ -2870,7 +2898,7 @@
     "bandwidth": null
   },
   {
-    "id": 7916,
+    "id": 7940,
     "name": "FILMBOX+ One Romania (576p)",
     "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
     "country": "PL",
@@ -2884,7 +2912,7 @@
     "bandwidth": null
   },
   {
-    "id": 7917,
+    "id": 7941,
     "name": "Filmex (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/Hiz2OyC.png",
     "country": "MX",
@@ -2898,7 +2926,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7918,
+    "id": 7942,
     "name": "Filmex Clasico (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/D3dj4mv.png",
     "country": "MX",
@@ -2912,7 +2940,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7919,
+    "id": 7943,
     "name": "FilmRise Forensic Files (720p) [Geo-blocked]",
     "logo": "https://i.imgur.com/8j2npVc.png",
     "country": "US",
@@ -2926,7 +2954,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7920,
+    "id": 7944,
     "name": "FilmUADrama",
     "logo": "https://i.imgur.com/Hnwsh5d.png",
     "country": "UA",
@@ -2940,7 +2968,7 @@
     "bandwidth": null
   },
   {
-    "id": 7921,
+    "id": 7945,
     "name": "FMH Movies (1080p)",
     "logo": "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png",
     "country": "US",
@@ -2951,10 +2979,10 @@
     "url": "http://45.186.254.75:8000/play/a07j/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 4657000
+    "bandwidth": 3367000
   },
   {
-    "id": 7922,
+    "id": 7946,
     "name": "FreeTV Movies 10 Stars",
     "logo": "https://antifriz.tv/storage/images/channel_logos/eea82b9c9355872e3b5d457aee38184c.png",
     "country": "IL",
@@ -2968,7 +2996,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7923,
+    "id": 7947,
     "name": "FreeTV Movies Action",
     "logo": "https://cms.freetv.tv/uploads/movies_action_a5e6590270.webp",
     "country": "IL",
@@ -2982,7 +3010,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7924,
+    "id": 7948,
     "name": "FreeTV Movies Comedy",
     "logo": "https://cms.freetv.tv/uploads/movies_comedy_08ad949d19.webp",
     "country": "IL",
@@ -2996,7 +3024,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7925,
+    "id": 7949,
     "name": "FreeTV Movies Drama",
     "logo": "https://cms.freetv.tv/uploads/movies_drama_a61206165b.webp",
     "country": "IL",
@@ -3010,7 +3038,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7926,
+    "id": 7950,
     "name": "FreeTV Movies Family",
     "logo": "https://cms.freetv.tv/uploads/movies_family_dba8c5d33e.png",
     "country": "IL",
@@ -3024,7 +3052,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7927,
+    "id": 7951,
     "name": "FreeTV Movies Feel Good",
     "logo": "https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png",
     "country": "IL",
@@ -3038,7 +3066,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7928,
+    "id": 7952,
     "name": "FreeTV Movies Horror",
     "logo": "https://cms.freetv.tv/uploads/movies_horror_c9da326579.webp",
     "country": "IL",
@@ -3052,7 +3080,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7929,
+    "id": 7953,
     "name": "FreeTV Movies Israeli",
     "logo": "https://cms.freetv.tv/uploads/movies_israeli_cba89b2f95.webp",
     "country": "IL",
@@ -3066,7 +3094,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7930,
+    "id": 7954,
     "name": "FreeTV Movies Romantic",
     "logo": "https://cms.freetv.tv/uploads/movie_romance_ad8b023d3f.webp",
     "country": "IL",
@@ -3080,7 +3108,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7931,
+    "id": 7955,
     "name": "FreeTV Movies Thriller",
     "logo": "https://cms.freetv.tv/uploads/tvthriller_679621a6ed.png",
     "country": "IL",
@@ -3094,7 +3122,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7932,
+    "id": 7956,
     "name": "FreeTV Series Global",
     "logo": "https://cms.freetv.tv/uploads/series_global_0b4913dd85.webp",
     "country": "IL",
@@ -3108,7 +3136,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 7933,
+    "id": 7957,
     "name": "Frequence Novelas (1080p)",
     "logo": "https://i.imgur.com/fEjNAps.png",
     "country": "FR",
@@ -3122,7 +3150,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 7934,
+    "id": 7958,
     "name": "FrightFlix (720p)",
     "logo": "https://i.imgur.com/rgNQYAl.png",
     "country": "US",
@@ -3136,7 +3164,7 @@
     "bandwidth": 3467144
   },
   {
-    "id": 7935,
+    "id": 7959,
     "name": "Ghost Hunters (1080p)",
     "logo": "https://i.imgur.com/KdBr6rG.png",
     "country": "US",
@@ -3150,7 +3178,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7936,
+    "id": 7960,
     "name": "Gold Star",
     "logo": "",
     "country": "IR",
@@ -3164,7 +3192,7 @@
     "bandwidth": null
   },
   {
-    "id": 7937,
+    "id": 7961,
     "name": "Goldmines (576p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
     "country": "IN",
@@ -3175,10 +3203,10 @@
     "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1490000
+    "bandwidth": 1420000
   },
   {
-    "id": 7938,
+    "id": 7962,
     "name": "Goldmines Movies (576p)",
     "logo": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540",
     "country": "IN",
@@ -3192,7 +3220,7 @@
     "bandwidth": 1570000
   },
   {
-    "id": 7939,
+    "id": 7963,
     "name": "Grand Cinema",
     "logo": "",
     "country": "TR",
@@ -3206,7 +3234,7 @@
     "bandwidth": null
   },
   {
-    "id": 7940,
+    "id": 7964,
     "name": "Gravitas Movies (1080p)",
     "logo": "https://i.imgur.com/H2hD4vT.png",
     "country": "US",
@@ -3220,7 +3248,7 @@
     "bandwidth": 4715744
   },
   {
-    "id": 7941,
+    "id": 7965,
     "name": "GREAT! movies (1080p)",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png",
     "country": "UK",
@@ -3234,7 +3262,7 @@
     "bandwidth": 5903040
   },
   {
-    "id": 7942,
+    "id": 7966,
     "name": "GREAT! romance (1080p)",
     "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png",
     "country": "UK",
@@ -3248,7 +3276,7 @@
     "bandwidth": 5903040
   },
   {
-    "id": 7943,
+    "id": 7967,
     "name": "Grjngo Western Movies (720p)",
     "logo": "https://i.imgur.com/wFqhK3p.png",
     "country": "DE",
@@ -3262,7 +3290,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 7944,
+    "id": 7968,
     "name": "Hallmark Movies & More (1080p)",
     "logo": "https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png",
     "country": "US",
@@ -3276,7 +3304,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 7945,
+    "id": 7969,
     "name": "Harbin Movie Channel",
     "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
     "country": "CN",
@@ -3290,7 +3318,7 @@
     "bandwidth": null
   },
   {
-    "id": 7946,
+    "id": 7970,
     "name": "HauntTV (1080p)",
     "logo": "https://images.pluto.tv/channels/63934c218ef524000757b122/colorLogoPNG.png",
     "country": "CA",
@@ -3304,7 +3332,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7947,
+    "id": 7971,
     "name": "HBO 2 (Czech Republic)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226",
     "country": "CZ",
@@ -3318,7 +3346,7 @@
     "bandwidth": null
   },
   {
-    "id": 7948,
+    "id": 7972,
     "name": "HBO 2 (Poland) (1080p)",
     "logo": "https://i.imgur.com/2e3muOJ.png",
     "country": "PL",
@@ -3329,10 +3357,10 @@
     "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 5190000
+    "bandwidth": 5140000
   },
   {
-    "id": 7949,
+    "id": 7973,
     "name": "HBO 2 (Romania) (576i)",
     "logo": "https://i.imgur.com/53mBgZI.png",
     "country": "RO",
@@ -3346,7 +3374,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7950,
+    "id": 7974,
     "name": "HBO 2 Latin America HD (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png",
     "country": "US",
@@ -3357,10 +3385,10 @@
     "url": "http://45.171.64.30:6060/play/a00i/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 2810000
+    "bandwidth": 2775000
   },
   {
-    "id": 7951,
+    "id": 7975,
     "name": "HBO 3 (Czech Republic)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202",
     "country": "CZ",
@@ -3374,7 +3402,7 @@
     "bandwidth": null
   },
   {
-    "id": 7952,
+    "id": 7976,
     "name": "HBO 3 (Poland) (1080p)",
     "logo": "https://i.imgur.com/3QIHh2V.png",
     "country": "PL",
@@ -3388,7 +3416,7 @@
     "bandwidth": 5210000
   },
   {
-    "id": 7953,
+    "id": 7977,
     "name": "HBO 3 (Romania) (576i)",
     "logo": "https://i.imgur.com/3QIHh2V.png",
     "country": "RO",
@@ -3402,7 +3430,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7954,
+    "id": 7978,
     "name": "HBO (Czech Republic)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a9/HBO_Silver_glossy_logo.svg/revision/latest?cb=20260529155924",
     "country": "CZ",
@@ -3416,7 +3444,7 @@
     "bandwidth": null
   },
   {
-    "id": 7955,
+    "id": 7979,
     "name": "HBO (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
     "country": "RO",
@@ -3430,7 +3458,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 7956,
+    "id": 7980,
     "name": "HBO Asia (720p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
     "country": "SG",
@@ -3444,7 +3472,7 @@
     "bandwidth": null
   },
   {
-    "id": 7957,
+    "id": 7981,
     "name": "HBO Asia HD (1080p)",
     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png",
     "country": "SG",
@@ -3458,7 +3486,7 @@
     "bandwidth": null
   },
   {
-    "id": 7958,
+    "id": 7982,
     "name": "HBO Latin America SD (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
     "country": "US",
@@ -3469,10 +3497,10 @@
     "url": "https://streaming.onnethn.com/HBO/playlist.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 3300000
+    "bandwidth": 3790000
   },
   {
-    "id": 7959,
+    "id": 7983,
     "name": "HBO+ Latin America (720p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png",
     "country": "US",
@@ -3483,10 +3511,10 @@
     "url": "http://15.204.246.24:8080/HBOPlusHD/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 3600000
+    "bandwidth": 2890000
   },
   {
-    "id": 7960,
+    "id": 7984,
     "name": "Hell's Kitchen (1080p)",
     "logo": "https://i.imgur.com/P9eT0O9.png",
     "country": "US",
@@ -3500,7 +3528,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7961,
+    "id": 7985,
     "name": "Hero (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/4t5JQLY.png",
     "country": "FI",
@@ -3514,7 +3542,7 @@
     "bandwidth": null
   },
   {
-    "id": 7962,
+    "id": 7986,
     "name": "HerSphere (1080p) [Geo-blocked]",
     "logo": "https://provider-static.plex.tv/epg/cms/production/3ed082aa-5659-4fd0-8775-22613a65f924/HerSphere_1500x1000_Logo_Dark.png",
     "country": "US",
@@ -3528,7 +3556,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7963,
+    "id": 7987,
     "name": "Home.Made.Nation (1080p)",
     "logo": "https://i.imgur.com/IdGNIoB.png",
     "country": "US",
@@ -3542,7 +3570,7 @@
     "bandwidth": 4362312
   },
   {
-    "id": 7964,
+    "id": 7988,
     "name": "Homes Under Hammer (720p)",
     "logo": "https://i.imgur.com/P5Haaln.png",
     "country": "US",
@@ -3556,7 +3584,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 7965,
+    "id": 7989,
     "name": "Horoshee Kino (720p)",
     "logo": "https://i.imgur.com/ZbOqfy4.png",
     "country": "RU",
@@ -3567,10 +3595,10 @@
     "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5490000
+    "bandwidth": 5510000
   },
   {
-    "id": 7966,
+    "id": 7990,
     "name": "IFC (1080p)",
     "logo": "https://i.imgur.com/bQdkyF9.png",
     "country": "US",
@@ -3584,7 +3612,7 @@
     "bandwidth": 5290000
   },
   {
-    "id": 7967,
+    "id": 7991,
     "name": "Impossible Quiz Show (1080p)",
     "logo": "https://i.imgur.com/9EWffqx.png",
     "country": "US",
@@ -3598,7 +3626,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7968,
+    "id": 7992,
     "name": "Inside Crime (1080p)",
     "logo": "https://i.imgur.com/wvQYWsj.png",
     "country": "US",
@@ -3612,7 +3640,7 @@
     "bandwidth": 5903040
   },
   {
-    "id": 7969,
+    "id": 7993,
     "name": "Johnny Carson TV (720p)",
     "logo": "https://i.imgur.com/KBTqpJ7.png",
     "country": "US",
@@ -3626,7 +3654,7 @@
     "bandwidth": 6137560
   },
   {
-    "id": 7970,
+    "id": 7994,
     "name": "Judge Faith (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/BXgfOzW.png",
     "country": "US",
@@ -3640,7 +3668,7 @@
     "bandwidth": 7619040
   },
   {
-    "id": 7971,
+    "id": 7995,
     "name": "Judge Nosey (1080p)",
     "logo": "https://i.imgur.com/S4r98AB.png",
     "country": "US",
@@ -3654,7 +3682,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7972,
+    "id": 7996,
     "name": "Kairali We (576p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png",
     "country": "IN",
@@ -3668,7 +3696,7 @@
     "bandwidth": 2020000
   },
   {
-    "id": 7973,
+    "id": 7997,
     "name": "KidsFlix (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/4Pn0ADQ.png",
     "country": "US",
@@ -3682,7 +3710,7 @@
     "bandwidth": 2300000
   },
   {
-    "id": 7974,
+    "id": 7998,
     "name": "Kino 1 [Not 24/7]",
     "logo": "https://i.imgur.com/zsCPLs4.png",
     "country": "RU",
@@ -3696,7 +3724,7 @@
     "bandwidth": null
   },
   {
-    "id": 7975,
+    "id": 7999,
     "name": "Kino Barrandov",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Kino_Barrandov_logo.png/960px-Kino_Barrandov_logo.png",
     "country": "CZ",
@@ -3710,7 +3738,7 @@
     "bandwidth": null
   },
   {
-    "id": 7976,
+    "id": 8000,
     "name": "Kino Nova",
     "logo": "https://i.imgur.com/hMqEY0J.png",
     "country": "BG",
@@ -3724,7 +3752,7 @@
     "bandwidth": null
   },
   {
-    "id": 7977,
+    "id": 8001,
     "name": "Kinopremyera (1080p)",
     "logo": "https://i.imgur.com/s0UYT8T.png",
     "country": "RU",
@@ -3735,10 +3763,10 @@
     "url": "http://185.121.1.163:8083/Kinopremyera/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 890000
+    "bandwidth": 810000
   },
   {
-    "id": 7978,
+    "id": 8002,
     "name": "Kinosemja (576p)",
     "logo": "https://i.imgur.com/4BF5VeK.png",
     "country": "RU",
@@ -3749,10 +3777,10 @@
     "url": "http://185.121.1.163:8083/Kinosemya/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1170000
+    "bandwidth": 950000
   },
   {
-    "id": 7979,
+    "id": 8003,
     "name": "Kinoseriya (576p)",
     "logo": "https://i.imgur.com/iao7zLZ.png",
     "country": "RU",
@@ -3766,7 +3794,7 @@
     "bandwidth": null
   },
   {
-    "id": 7980,
+    "id": 8004,
     "name": "Kuriakos Cine (1080p)",
     "logo": "https://i.imgur.com/CZViCwB.jpg",
     "country": "PT",
@@ -3780,7 +3808,7 @@
     "bandwidth": 30048000
   },
   {
-    "id": 7981,
+    "id": 8005,
     "name": "Latina Clasicos (1080p)",
     "logo": "https://i.imgur.com/q0dAWyj.png",
     "country": "PE",
@@ -3791,10 +3819,10 @@
     "url": "https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2432099
+    "bandwidth": 2942726
   },
   {
-    "id": 7982,
+    "id": 8006,
     "name": "Lifetime Movies (1080p)",
     "logo": "https://i.imgur.com/BWmqYTO.png",
     "country": "US",
@@ -3805,24 +3833,10 @@
     "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3490000
+    "bandwidth": 3980000
   },
   {
-    "id": 7983,
-    "name": "Lollywood HD TV",
-    "logo": "https://i.imgur.com/fQhrsdr.png",
-    "country": "CD",
-    "countryName": "DR Congo",
-    "flag": "🇨🇩",
-    "language": "Unknown",
-    "category": "Movies",
-    "url": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
-    "premium": false,
-    "resolution": "720p",
-    "bandwidth": null
-  },
-  {
-    "id": 7984,
+    "id": 8007,
     "name": "Love Thy Neighbor (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/tBPSVDr.png",
     "country": "US",
@@ -3836,7 +3850,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 7985,
+    "id": 8008,
     "name": "Maah TV (720p)",
     "logo": "https://i.imgur.com/FkyueH6.png",
     "country": "MY",
@@ -3850,7 +3864,7 @@
     "bandwidth": null
   },
   {
-    "id": 7986,
+    "id": 8009,
     "name": "Made In Hollywood (720p)",
     "logo": "https://i.imgur.com/p16HNIM.png",
     "country": "US",
@@ -3864,7 +3878,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 7987,
+    "id": 8010,
     "name": "Magyar Mozi TV",
     "logo": "https://i.imgur.com/cXajs8V.png",
     "country": "HU",
@@ -3878,7 +3892,7 @@
     "bandwidth": null
   },
   {
-    "id": 7988,
+    "id": 8011,
     "name": "Maha Movie (576p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Maha_Movies.png",
     "country": "IN",
@@ -3892,7 +3906,7 @@
     "bandwidth": null
   },
   {
-    "id": 7989,
+    "id": 8012,
     "name": "Mahua Play (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mahua_Play.png",
     "country": "IN",
@@ -3903,10 +3917,10 @@
     "url": "https://cdn.ottlive.co.in/mahuaplay/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2490000
+    "bandwidth": 2450000
   },
   {
-    "id": 7990,
+    "id": 8013,
     "name": "Manoranjan Movies (576p)",
     "logo": "https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540",
     "country": "IN",
@@ -3920,7 +3934,7 @@
     "bandwidth": null
   },
   {
-    "id": 7991,
+    "id": 8014,
     "name": "Maraya (1080p)",
     "logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
     "country": "SA",
@@ -3934,7 +3948,7 @@
     "bandwidth": 7333040
   },
   {
-    "id": 7992,
+    "id": 8015,
     "name": "Maverick Black Cinema (1080p)",
     "logo": "https://images.fubo.tv/station_logos/maverick_black_cinema_c.png",
     "country": "US",
@@ -3948,7 +3962,21 @@
     "bandwidth": 4403200
   },
   {
-    "id": 7993,
+    "id": 8016,
+    "name": "Maxcine 2 (720p)",
+    "logo": "https://gia.tv/streams/pptv/209163.png",
+    "country": "US",
+    "countryName": "United States",
+    "flag": "🇺🇸",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 3130000
+  },
+  {
+    "id": 8017,
     "name": "Maxcine Comedy (720p)",
     "logo": "https://gia.tv/streams/pptv/208730.png",
     "country": "US",
@@ -3959,10 +3987,10 @@
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1290000
+    "bandwidth": 3090000
   },
   {
-    "id": 7994,
+    "id": 8018,
     "name": "Maxcine Family (720p)",
     "logo": "https://gia.tv/streams/pptv/208817.png",
     "country": "US",
@@ -3973,10 +4001,10 @@
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 520000
+    "bandwidth": 2280000
   },
   {
-    "id": 7995,
+    "id": 8019,
     "name": "MBC Bollywood (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/TTAGFHG.png",
     "country": "AE",
@@ -3990,7 +4018,7 @@
     "bandwidth": 3240000
   },
   {
-    "id": 7996,
+    "id": 8020,
     "name": "MBC Drama USA (1080p)",
     "logo": "https://i.imgur.com/g5PWnqp.png",
     "country": "US",
@@ -4004,7 +4032,7 @@
     "bandwidth": 3240000
   },
   {
-    "id": 7997,
+    "id": 8021,
     "name": "MBC Masr Drama (1080p)",
     "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
     "country": "SA",
@@ -4018,7 +4046,7 @@
     "bandwidth": 3240000
   },
   {
-    "id": 7998,
+    "id": 8022,
     "name": "MBC Max (1080p)",
     "logo": "https://i.imgur.com/A02CptP.png",
     "country": "SA",
@@ -4029,10 +4057,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2770000
+    "bandwidth": 2670000
   },
   {
-    "id": 7999,
+    "id": 8023,
     "name": "MBC+ Drama (1080p)",
     "logo": "https://i.imgur.com/lxWdjXG.png",
     "country": "SA",
@@ -4046,7 +4074,7 @@
     "bandwidth": 3240000
   },
   {
-    "id": 8000,
+    "id": 8024,
     "name": "MCI Television (1080p)",
     "logo": "https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",
     "country": "CO",
@@ -4060,7 +4088,7 @@
     "bandwidth": null
   },
   {
-    "id": 8001,
+    "id": 8025,
     "name": "McLeod's Daughters (1080p)",
     "logo": "https://i.imgur.com/q4BBDzw.png",
     "country": "US",
@@ -4074,7 +4102,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8002,
+    "id": 8026,
     "name": "Mega Cine TV (1080p)",
     "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
     "country": "DO",
@@ -4085,10 +4113,10 @@
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2730000
+    "bandwidth": 2720000
   },
   {
-    "id": 8003,
+    "id": 8027,
     "name": "Memorias TV Film (1080p)",
     "logo": "https://i.imgur.com/vNfjW6Y.png",
     "country": "CO",
@@ -4099,10 +4127,10 @@
     "url": "http://190.60.41.52:25000/play/a052/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3496000
+    "bandwidth": 3451000
   },
   {
-    "id": 8004,
+    "id": 8028,
     "name": "Memorias TV Series (1080p)",
     "logo": "https://i.imgur.com/ohCSMhY.png",
     "country": "CO",
@@ -4113,10 +4141,10 @@
     "url": "http://190.60.41.52:25000/play/a053/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3371000
+    "bandwidth": 3415000
   },
   {
-    "id": 8005,
+    "id": 8029,
     "name": "Meta Film TV",
     "logo": "",
     "country": "IR",
@@ -4130,7 +4158,7 @@
     "bandwidth": null
   },
   {
-    "id": 8006,
+    "id": 8030,
     "name": "Midsomer Murders (1080p)",
     "logo": "https://i.imgur.com/VFqfyfY.png",
     "country": "US",
@@ -4144,7 +4172,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 8007,
+    "id": 8031,
     "name": "MN+ (720p)",
     "logo": "https://new.skytel.mn/uploads/channel/mn-676145a957d06.jpeg",
     "country": "MN",
@@ -4158,7 +4186,7 @@
     "bandwidth": 4948415
   },
   {
-    "id": 8008,
+    "id": 8032,
     "name": "Most Haunted (1080p)",
     "logo": "https://images.pluto.tv/channels/66d722d31878f200081c2c64/colorLogoPNG.png",
     "country": "UK",
@@ -4172,7 +4200,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8009,
+    "id": 8033,
     "name": "Movie Bangla",
     "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681",
     "country": "BD",
@@ -4186,7 +4214,7 @@
     "bandwidth": null
   },
   {
-    "id": 8010,
+    "id": 8034,
     "name": "Movie Punjab (720p)",
     "logo": "https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png",
     "country": "IN",
@@ -4197,10 +4225,10 @@
     "url": "https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1790000
+    "bandwidth": 1800000
   },
   {
-    "id": 8011,
+    "id": 8035,
     "name": "Movie Star (720p)",
     "logo": "https://i.imgur.com/DdZH49P.png",
     "country": "BG",
@@ -4211,10 +4239,10 @@
     "url": "https://shift03.isp.bg/MovieStar/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 8800000
+    "bandwidth": 8720000
   },
   {
-    "id": 8012,
+    "id": 8036,
     "name": "MovieBox (1080p)",
     "logo": "https://www.mongolsat.mn/assets/img/channel/909.png",
     "country": "MN",
@@ -4228,7 +4256,7 @@
     "bandwidth": null
   },
   {
-    "id": 8013,
+    "id": 8037,
     "name": "Movies Action (1080p)",
     "logo": "https://i.imgur.com/NIVhISa.png",
     "country": "SA",
@@ -4242,7 +4270,7 @@
     "bandwidth": 7333040
   },
   {
-    "id": 8014,
+    "id": 8038,
     "name": "Movies Thriller (1080p)",
     "logo": "https://i.imgur.com/JWihdcl.png",
     "country": "SA",
@@ -4256,7 +4284,7 @@
     "bandwidth": 7333040
   },
   {
-    "id": 8015,
+    "id": 8039,
     "name": "MovieSphere (1080p)",
     "logo": "https://i.imgur.com/h1ejU90.png",
     "country": "US",
@@ -4270,7 +4298,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8016,
+    "id": 8040,
     "name": "MovieSphere AU (1080p)",
     "logo": "https://i.imgur.com/h1ejU90.png",
     "country": "US",
@@ -4284,7 +4312,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8017,
+    "id": 8041,
     "name": "MovieSphere UK (1080p)",
     "logo": "https://i.imgur.com/h1ejU90.png",
     "country": "US",
@@ -4298,7 +4326,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8018,
+    "id": 8042,
     "name": "MovieSphere Gold WFXT (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MovieSphere_Gold_2025_logo.svg/500px-MovieSphere_Gold_2025_logo.svg.png",
     "country": "US",
@@ -4312,7 +4340,7 @@
     "bandwidth": 5058864
   },
   {
-    "id": 8019,
+    "id": 8043,
     "name": "Mozi+",
     "logo": "https://i.imgur.com/LtCnPFJ.png",
     "country": "HU",
@@ -4326,7 +4354,7 @@
     "bandwidth": null
   },
   {
-    "id": 8020,
+    "id": 8044,
     "name": "Moziverzum",
     "logo": "https://i.imgur.com/NMifecQ.png",
     "country": "HU",
@@ -4340,7 +4368,7 @@
     "bandwidth": null
   },
   {
-    "id": 8021,
+    "id": 8045,
     "name": "MST3K (1080p)",
     "logo": "https://i.imgur.com/2LSdcga.png",
     "country": "US",
@@ -4354,7 +4382,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8022,
+    "id": 8046,
     "name": "MultiPremier (1080p)",
     "logo": "https://i.imgur.com/H3PzGZW.png",
     "country": "MX",
@@ -4365,10 +4393,10 @@
     "url": "http://168.196.127.137:6001/play/a08n/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1191000
+    "bandwidth": 1181000
   },
   {
-    "id": 8023,
+    "id": 8047,
     "name": "MWD Movies [Not 24/7]",
     "logo": "https://i.imgur.com/5KRsqeF.png",
     "country": "MM",
@@ -4382,7 +4410,7 @@
     "bandwidth": null
   },
   {
-    "id": 8024,
+    "id": 8048,
     "name": "Mythbusters (1080p)",
     "logo": "https://i.imgur.com/wzzjvcH.png",
     "country": "US",
@@ -4396,7 +4424,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8025,
+    "id": 8049,
     "name": "MyTime Movie Network (Brazil) (720p)",
     "logo": "https://i.imgur.com/aiGQtzI.png",
     "country": "BR",
@@ -4410,7 +4438,7 @@
     "bandwidth": 3572800
   },
   {
-    "id": 8026,
+    "id": 8050,
     "name": "MyTime Movie Network (Mexico) (720p)",
     "logo": "https://i.imgur.com/pw4NZK1.png",
     "country": "MX",
@@ -4424,7 +4452,7 @@
     "bandwidth": 3572800
   },
   {
-    "id": 8027,
+    "id": 8051,
     "name": "MyTime Movie Network (Spain) (1080p)",
     "logo": "https://i.imgur.com/pw4NZK1.png",
     "country": "ES",
@@ -4438,7 +4466,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8028,
+    "id": 8052,
     "name": "MyTime Movie Network (United Kingdom) (1080p)",
     "logo": "https://i.imgur.com/pw4NZK1.png",
     "country": "UK",
@@ -4452,7 +4480,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8029,
+    "id": 8053,
     "name": "MyTime Movie Network East (1080p)",
     "logo": "https://i.imgur.com/HYgxPVQ.png",
     "country": "US",
@@ -4466,7 +4494,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8030,
+    "id": 8054,
     "name": "Nevskiy (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/nevski_llive.jpg",
     "country": "RU",
@@ -4477,10 +4505,10 @@
     "url": "https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2810000
+    "bandwidth": 2790000
   },
   {
-    "id": 8031,
+    "id": 8055,
     "name": "NEW K.MOVIES (1080p)",
     "logo": "https://i.imgur.com/wCgirjc.png",
     "country": "US",
@@ -4494,7 +4522,7 @@
     "bandwidth": 4314200
   },
   {
-    "id": 8032,
+    "id": 8056,
     "name": "Next HD (480p)",
     "logo": "https://i.imgur.com/c2rF3SS.png",
     "country": "PY",
@@ -4505,10 +4533,10 @@
     "url": "https://live.enhdtv.com:19360/nexthd/nexthd.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1860000
+    "bandwidth": 2250000
   },
   {
-    "id": 8033,
+    "id": 8057,
     "name": "NH BollyFlix (1080p)",
     "logo": "https://i.ibb.co/yF9MPTDK/blyflx.png",
     "country": "IN",
@@ -4522,7 +4550,7 @@
     "bandwidth": null
   },
   {
-    "id": 8034,
+    "id": 8058,
     "name": "NH Tamil Gold (1080p)",
     "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png",
     "country": "IN",
@@ -4536,7 +4564,7 @@
     "bandwidth": 3128000
   },
   {
-    "id": 8035,
+    "id": 8059,
     "name": "Nolly Africa (1080p)",
     "logo": "https://i.imgur.com/IxtGpti.png",
     "country": "UK",
@@ -4550,7 +4578,7 @@
     "bandwidth": 4894400
   },
   {
-    "id": 8036,
+    "id": 8060,
     "name": "Nosey (1080p)",
     "logo": "https://i.imgur.com/i5doCQK.png",
     "country": "US",
@@ -4564,7 +4592,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8037,
+    "id": 8061,
     "name": "NOST (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
     "country": "US",
@@ -4575,10 +4603,10 @@
     "url": "https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2754107
+    "bandwidth": 2756343
   },
   {
-    "id": 8038,
+    "id": 8062,
     "name": "Nostalgia TV (1080p)",
     "logo": "https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",
     "country": "RO",
@@ -4592,7 +4620,7 @@
     "bandwidth": null
   },
   {
-    "id": 8039,
+    "id": 8063,
     "name": "Novelisima (1080p)",
     "logo": "https://i.imgur.com/8dUS3Ih.png",
     "country": "US",
@@ -4603,10 +4631,10 @@
     "url": "http://138.59.177.78:9999/play/a0gg/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3630000
+    "bandwidth": 3578000
   },
   {
-    "id": 8040,
+    "id": 8064,
     "name": "On Patrol: Live (1080p)",
     "logo": "https://i.imgur.com/OAThfQx.png",
     "country": "US",
@@ -4620,7 +4648,7 @@
     "bandwidth": 4909291
   },
   {
-    "id": 8041,
+    "id": 8065,
     "name": "OSN Movies Action (1080p)",
     "logo": "https://i.imgur.com/uOzyKup.png",
     "country": "AE",
@@ -4634,7 +4662,7 @@
     "bandwidth": 3330000
   },
   {
-    "id": 8042,
+    "id": 8066,
     "name": "OSN Movies Hollywood (1080p)",
     "logo": "https://i.imgur.com/ygywH3O.png",
     "country": "AE",
@@ -4648,7 +4676,7 @@
     "bandwidth": 3330000
   },
   {
-    "id": 8043,
+    "id": 8067,
     "name": "OSN Series Prime (1080p)",
     "logo": "https://i.imgur.com/5UO3QHi.png",
     "country": "AE",
@@ -4659,10 +4687,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1950000
+    "bandwidth": 1670000
   },
   {
-    "id": 8044,
+    "id": 8068,
     "name": "OuterSphere (1080p)",
     "logo": "https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png",
     "country": "US",
@@ -4676,7 +4704,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8045,
+    "id": 8069,
     "name": "Paramount Network (Poland) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
     "country": "PL",
@@ -4687,10 +4715,10 @@
     "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5560000
+    "bandwidth": 5310000
   },
   {
-    "id": 8046,
+    "id": 8070,
     "name": "Paramount Network (United States) (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",
     "country": "US",
@@ -4701,10 +4729,10 @@
     "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5170000
+    "bandwidth": 4570000
   },
   {
-    "id": 8047,
+    "id": 8071,
     "name": "PBS Antiques Roadshow (1080p)",
     "logo": "https://i.imgur.com/U9CYaok.png",
     "country": "US",
@@ -4718,7 +4746,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8048,
+    "id": 8072,
     "name": "PBS Nature (1080p)",
     "logo": "https://i.imgur.com/Brry7cZ.png",
     "country": "US",
@@ -4732,7 +4760,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8049,
+    "id": 8073,
     "name": "Persiana Cinema",
     "logo": "https://i.imgur.com/hgIro9r.png",
     "country": "FR",
@@ -4746,7 +4774,7 @@
     "bandwidth": null
   },
   {
-    "id": 8050,
+    "id": 8074,
     "name": "Persiana Family",
     "logo": "https://i.imgur.com/lMZsuWi.png",
     "country": "FR",
@@ -4760,7 +4788,7 @@
     "bandwidth": null
   },
   {
-    "id": 8051,
+    "id": 8075,
     "name": "Persiana Iranian",
     "logo": "https://i.imgur.com/vqrrpBi.png",
     "country": "FR",
@@ -4774,7 +4802,7 @@
     "bandwidth": null
   },
   {
-    "id": 8052,
+    "id": 8076,
     "name": "Persiana Korea",
     "logo": "https://i.imgur.com/si2ZnIA.png",
     "country": "FR",
@@ -4788,7 +4816,7 @@
     "bandwidth": null
   },
   {
-    "id": 8053,
+    "id": 8077,
     "name": "Persiana Plus",
     "logo": "https://i.imgur.com/0xttibX.png",
     "country": "FR",
@@ -4802,7 +4830,7 @@
     "bandwidth": null
   },
   {
-    "id": 8054,
+    "id": 8078,
     "name": "Persiana Series",
     "logo": "",
     "country": "FR",
@@ -4816,7 +4844,7 @@
     "bandwidth": null
   },
   {
-    "id": 8055,
+    "id": 8079,
     "name": "Perviy otdel (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/perv_otdel_llive.jpg",
     "country": "RU",
@@ -4830,7 +4858,7 @@
     "bandwidth": 2810000
   },
   {
-    "id": 8056,
+    "id": 8080,
     "name": "Pes (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/pes_llive.jpg",
     "country": "RU",
@@ -4841,10 +4869,10 @@
     "url": "https://cdn-dvr.ntv.ru/Pes/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2670000
+    "bandwidth": 2660000
   },
   {
-    "id": 8057,
+    "id": 8081,
     "name": "Pitaara (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png",
     "country": "IN",
@@ -4858,7 +4886,7 @@
     "bandwidth": 3632710
   },
   {
-    "id": 8058,
+    "id": 8082,
     "name": "Pocket Films",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png",
     "country": "IN",
@@ -4872,7 +4900,7 @@
     "bandwidth": null
   },
   {
-    "id": 8059,
+    "id": 8083,
     "name": "Popcorn Central (1080p)",
     "logo": "https://i.imgur.com/ULGVjyC.png",
     "country": "MX",
@@ -4886,21 +4914,7 @@
     "bandwidth": 4787200
   },
   {
-    "id": 8060,
-    "name": "Pro Cinema (576i)",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
-    "country": "RO",
-    "countryName": "Romania",
-    "flag": "🇷🇴",
-    "language": "Unknown",
-    "category": "Movies",
-    "url": "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8",
-    "premium": false,
-    "resolution": "720p",
-    "bandwidth": 3590000
-  },
-  {
-    "id": 8061,
+    "id": 8084,
     "name": "Punjabi Shorts (1080p)",
     "logo": "https://www.thegtcnetwork.com/punjabi-shorts.jpg",
     "country": "IN",
@@ -4911,10 +4925,10 @@
     "url": "https://gtc.ottlive.co.in/punjabshort/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 4800000
+    "bandwidth": 4930000
   },
   {
-    "id": 8062,
+    "id": 8085,
     "name": "Pure Flix TV (1080p) [Geo-blocked]",
     "logo": "https://www.tablotv.com/wp-content/uploads/2025/05/PureFlixTV_black.png",
     "country": "US",
@@ -4928,7 +4942,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8063,
+    "id": 8086,
     "name": "Rai Movie (1080p)",
     "logo": "https://i.imgur.com/0FjxXU9.png",
     "country": "IT",
@@ -4939,10 +4953,10 @@
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 4870000
+    "bandwidth": 5600000
   },
   {
-    "id": 8064,
+    "id": 8087,
     "name": "Rai Movie HD (1080p)",
     "logo": "https://i.imgur.com/0FjxXU9.png",
     "country": "IT",
@@ -4953,10 +4967,24 @@
     "url": "http://team-tv.co:81/raimovie/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3730000
+    "bandwidth": 3910000
   },
   {
-    "id": 8065,
+    "id": 8088,
+    "name": "Raj Digital Plus (1080p)",
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png",
+    "country": "IN",
+    "countryName": "India",
+    "flag": "🇮🇳",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8",
+    "premium": false,
+    "resolution": "1080p",
+    "bandwidth": 6128000
+  },
+  {
+    "id": 8089,
     "name": "Runtime Espanol (720p)",
     "logo": "https://i.imgur.com/OMQq19N.png",
     "country": "US",
@@ -4970,7 +4998,7 @@
     "bandwidth": 3071200
   },
   {
-    "id": 8066,
+    "id": 8090,
     "name": "Savri Maranan",
     "logo": "https://antifriz.tv/storage/images/channel_logos/bc02989685ba135777c0821ef835e4bb.png",
     "country": "IL",
@@ -4984,7 +5012,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 8067,
+    "id": 8091,
     "name": "Scares by Shudder (1080p)",
     "logo": "https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg",
     "country": "US",
@@ -4998,7 +5026,7 @@
     "bandwidth": 6591200
   },
   {
-    "id": 8068,
+    "id": 8092,
     "name": "Sci Fi (720p)",
     "logo": "https://i.imgur.com/FPumwfg.png",
     "country": "RS",
@@ -5012,7 +5040,7 @@
     "bandwidth": 2223600
   },
   {
-    "id": 8069,
+    "id": 8093,
     "name": "ScreamIN (1080p)",
     "logo": "https://i.imgur.com/tGmKbil.png",
     "country": "FR",
@@ -5026,7 +5054,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 8070,
+    "id": 8094,
     "name": "Shef (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/shef_llive.jpg",
     "country": "RU",
@@ -5037,10 +5065,38 @@
     "url": "https://cdn-dvr.ntv.ru/Shef/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2800000
+    "bandwidth": 2720000
   },
   {
-    "id": 8071,
+    "id": 8095,
+    "name": "Showtime 2 (480p)",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
+    "country": "US",
+    "countryName": "United States",
+    "flag": "🇺🇸",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8",
+    "premium": true,
+    "resolution": "1080p",
+    "bandwidth": 3960000
+  },
+  {
+    "id": 8096,
+    "name": "Showtime Showcase (480p)",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png",
+    "country": "US",
+    "countryName": "United States",
+    "flag": "🇺🇸",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8",
+    "premium": true,
+    "resolution": "720p",
+    "bandwidth": 3720000
+  },
+  {
+    "id": 8097,
     "name": "Shubh Cinema TV (720p)",
     "logo": "https://i.imgur.com/RQhorAG.png",
     "country": "IN",
@@ -5054,7 +5110,7 @@
     "bandwidth": 2079642
   },
   {
-    "id": 8072,
+    "id": 8098,
     "name": "Silk Way Cinema (1080p) [Geo-blocked]",
     "logo": "https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",
     "country": "KZ",
@@ -5065,10 +5121,10 @@
     "url": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2970000
+    "bandwidth": 3200000
   },
   {
-    "id": 8073,
+    "id": 8099,
     "name": "Skoraya pomoshch (1080p)",
     "logo": "https://cdn2-static.ntv.ru/home/promo/24740/skoraya_pom_llive.jpg",
     "country": "RU",
@@ -5079,10 +5135,10 @@
     "url": "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2650000
+    "bandwidth": 2810000
   },
   {
-    "id": 8074,
+    "id": 8100,
     "name": "Sky Cinema Comedy (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png",
     "country": "IT",
@@ -5093,10 +5149,10 @@
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 4000000
+    "bandwidth": 4550000
   },
   {
-    "id": 8075,
+    "id": 8101,
     "name": "Sky Cinema Drama (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png",
     "country": "IT",
@@ -5106,11 +5162,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8",
     "premium": true,
-    "resolution": "1080p",
-    "bandwidth": 6620000
+    "resolution": "720p",
+    "bandwidth": 4500000
   },
   {
-    "id": 8076,
+    "id": 8102,
     "name": "Sky Crime (1080p)",
     "logo": "https://i.imgur.com/GtzBChY.png",
     "country": "IT",
@@ -5121,10 +5177,52 @@
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 4130000
+    "bandwidth": 4320000
   },
   {
-    "id": 8077,
+    "id": 8103,
+    "name": "Sky Primafila 1 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 1280000
+  },
+  {
+    "id": 8104,
+    "name": "Sky Primafila 2 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 1280000
+  },
+  {
+    "id": 8105,
+    "name": "Sky Primafila 4 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 670000
+  },
+  {
+    "id": 8106,
     "name": "Sky Primafila 5 (1080p)",
     "logo": "https://i.imgur.com/tSH7Jo8.png",
     "country": "IT",
@@ -5135,10 +5233,52 @@
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 2170000
+    "bandwidth": 1280000
   },
   {
-    "id": 8078,
+    "id": 8107,
+    "name": "Sky Primafila 10 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 1200000
+  },
+  {
+    "id": 8108,
+    "name": "Sky Primafila 16 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8",
+    "premium": false,
+    "resolution": "720p",
+    "bandwidth": 1810000
+  },
+  {
+    "id": 8109,
+    "name": "Sky Primafila 18 (1080p)",
+    "logo": "https://i.imgur.com/tSH7Jo8.png",
+    "country": "IT",
+    "countryName": "Italy",
+    "flag": "🇮🇹",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8",
+    "premium": false,
+    "resolution": "1080p",
+    "bandwidth": 7530000
+  },
+  {
+    "id": 8110,
     "name": "Sky Serie (1080p) [Not 24/7]",
     "logo": "https://i.imgur.com/ofaaIKf.png",
     "country": "IT",
@@ -5148,25 +5288,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8",
     "premium": false,
-    "resolution": "1080p",
-    "bandwidth": 7530000
+    "resolution": "720p",
+    "bandwidth": 4360000
   },
   {
-    "id": 8079,
-    "name": "SkyShowtime 1",
-    "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a0/SkyShowtime_1.svg/revision/latest?cb=20220920074626",
-    "country": "RO",
-    "countryName": "Romania",
-    "flag": "🇷🇴",
-    "language": "Unknown",
-    "category": "Movies",
-    "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fthor1.syndula001.cfd%2Fschi1%2Fusergendxn430rnd-got.htm",
-    "premium": true,
-    "resolution": "Unknown",
-    "bandwidth": null
-  },
-  {
-    "id": 8080,
+    "id": 8111,
     "name": "SkyShowtime 2",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/SkyShowtime_2.svg/revision/latest?cb=20220920074646",
     "country": "RO",
@@ -5180,7 +5306,7 @@
     "bandwidth": null
   },
   {
-    "id": 8081,
+    "id": 8112,
     "name": "SL 1",
     "logo": "https://i.imgur.com/n9cuM2W.jpg",
     "country": "IR",
@@ -5194,7 +5320,7 @@
     "bandwidth": null
   },
   {
-    "id": 8082,
+    "id": 8113,
     "name": "SL 2",
     "logo": "https://i.imgur.com/BVuUx5R.jpg",
     "country": "IR",
@@ -5208,7 +5334,7 @@
     "bandwidth": null
   },
   {
-    "id": 8083,
+    "id": 8114,
     "name": "Smotrim 100% Gorkogo (1080p)",
     "logo": "https://cdn.smotrim.ru/photobank/prod/large/156/126/56.jpg",
     "country": "RU",
@@ -5222,7 +5348,7 @@
     "bandwidth": null
   },
   {
-    "id": 8084,
+    "id": 8115,
     "name": "Smotrim 100% Klassika (1080p)",
     "logo": "https://i.imgur.com/aASNpKq.png",
     "country": "RU",
@@ -5236,7 +5362,7 @@
     "bandwidth": null
   },
   {
-    "id": 8085,
+    "id": 8116,
     "name": "Smotrim 100% Lyubov (1080p)",
     "logo": "https://i.imgur.com/4EFh0nu.png",
     "country": "RU",
@@ -5250,7 +5376,7 @@
     "bandwidth": null
   },
   {
-    "id": 8086,
+    "id": 8117,
     "name": "Smotrim 100% Muzhskoe (1080p)",
     "logo": "https://i.imgur.com/UY3fjYU.png",
     "country": "RU",
@@ -5264,7 +5390,7 @@
     "bandwidth": null
   },
   {
-    "id": 8087,
+    "id": 8118,
     "name": "Smotrim Chestnyy Detektiv (1080p)",
     "logo": "https://cdn-st3.smotrim.ru/vh/pictures/svg/444/241/8.svg",
     "country": "RU",
@@ -5275,10 +5401,10 @@
     "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 11690000
+    "bandwidth": 11790000
   },
   {
-    "id": 8088,
+    "id": 8119,
     "name": "Sonar Bangla (360p)",
     "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
     "country": "IN",
@@ -5289,10 +5415,10 @@
     "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1400000
+    "bandwidth": 1520000
   },
   {
-    "id": 8089,
+    "id": 8120,
     "name": "Soneri Cinema (360p)",
     "logo": "https://papaji.freetvindia.com/media/1056_FreeTV_Soneri_Cinema.png",
     "country": "IN",
@@ -5303,10 +5429,10 @@
     "url": "https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1440000
+    "bandwidth": 1920000
   },
   {
-    "id": 8090,
+    "id": 8121,
     "name": "Sony Max (720p)",
     "logo": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
     "country": "IN",
@@ -5320,7 +5446,7 @@
     "bandwidth": null
   },
   {
-    "id": 8091,
+    "id": 8122,
     "name": "Sony Movies (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
     "country": "US",
@@ -5331,10 +5457,10 @@
     "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3886452
+    "bandwidth": 3905957
   },
   {
-    "id": 8092,
+    "id": 8123,
     "name": "Sony Movies Latin America (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
     "country": "US",
@@ -5345,10 +5471,10 @@
     "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1630000
+    "bandwidth": 1510000
   },
   {
-    "id": 8093,
+    "id": 8124,
     "name": "Sony One Blacklist (1080p)",
     "logo": "https://i.imgur.com/uJC8rXr.png",
     "country": "FR",
@@ -5362,7 +5488,7 @@
     "bandwidth": 4725981
   },
   {
-    "id": 8094,
+    "id": 8125,
     "name": "Sony One Favoris (1080p)",
     "logo": "https://i.imgur.com/RO4AM4b.png",
     "country": "FR",
@@ -5376,7 +5502,7 @@
     "bandwidth": 4725600
   },
   {
-    "id": 8095,
+    "id": 8126,
     "name": "Sony One Hits Action (1080p)",
     "logo": "https://i.imgur.com/pXsZEsR.png",
     "country": "FR",
@@ -5390,7 +5516,7 @@
     "bandwidth": 4725829
   },
   {
-    "id": 8096,
+    "id": 8127,
     "name": "Sony One Hits Comedie (1080p)",
     "logo": "https://i.imgur.com/8sHuxxS.png",
     "country": "FR",
@@ -5404,7 +5530,7 @@
     "bandwidth": 4726231
   },
   {
-    "id": 8097,
+    "id": 8128,
     "name": "South Station (1080p)",
     "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png",
     "country": "IN",
@@ -5418,7 +5544,7 @@
     "bandwidth": 4650800
   },
   {
-    "id": 8098,
+    "id": 8129,
     "name": "Star Action (720p)",
     "logo": "https://i.imgur.com/XD1Tpet.png",
     "country": "US",
@@ -5429,10 +5555,10 @@
     "url": "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3020000
+    "bandwidth": 3310000
   },
   {
-    "id": 8099,
+    "id": 8130,
     "name": "Star Channel (Bulgaria)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
     "country": "BG",
@@ -5446,7 +5572,7 @@
     "bandwidth": null
   },
   {
-    "id": 8100,
+    "id": 8131,
     "name": "Star Channel (Chile) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
     "country": "CL",
@@ -5457,10 +5583,10 @@
     "url": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 1910000
+    "bandwidth": 1950000
   },
   {
-    "id": 8101,
+    "id": 8132,
     "name": "Star Channel Latin America (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
     "country": "US",
@@ -5471,10 +5597,10 @@
     "url": "http://15.204.246.24:8080/STARCHANNELHD/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 340000
+    "bandwidth": 1110000
   },
   {
-    "id": 8102,
+    "id": 8133,
     "name": "Star Channel Latin America South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
     "country": "US",
@@ -5488,7 +5614,7 @@
     "bandwidth": null
   },
   {
-    "id": 8103,
+    "id": 8134,
     "name": "Star Cinema",
     "logo": "https://i.imgur.com/5sis895.png",
     "country": "RU",
@@ -5502,7 +5628,7 @@
     "bandwidth": null
   },
   {
-    "id": 8104,
+    "id": 8135,
     "name": "Star Crime (Bulgaria)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Star_Crime_2023.svg/960px-Star_Crime_2023.svg.png",
     "country": "BG",
@@ -5516,7 +5642,7 @@
     "bandwidth": null
   },
   {
-    "id": 8105,
+    "id": 8136,
     "name": "Star Family (1080p)",
     "logo": "https://i.imgur.com/eGuGHnZ.png",
     "country": "RU",
@@ -5530,7 +5656,7 @@
     "bandwidth": null
   },
   {
-    "id": 8106,
+    "id": 8137,
     "name": "Star Life (Bulgaria)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Star_Life_2021.svg/960px-Star_Life_2021.svg.png",
     "country": "BG",
@@ -5544,7 +5670,7 @@
     "bandwidth": null
   },
   {
-    "id": 8107,
+    "id": 8138,
     "name": "Star Maa Movies HD (720p)",
     "logo": "https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540",
     "country": "IN",
@@ -5558,7 +5684,7 @@
     "bandwidth": null
   },
   {
-    "id": 8108,
+    "id": 8139,
     "name": "Star Movies Middle East (720p)",
     "logo": "https://i.imgur.com/JhT3k6R.png",
     "country": "AE",
@@ -5569,10 +5695,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3260000
+    "bandwidth": 3240000
   },
   {
-    "id": 8109,
+    "id": 8140,
     "name": "Starz (720p)",
     "logo": "https://i.imgur.com/N7oSm4d.png",
     "country": "US",
@@ -5583,10 +5709,10 @@
     "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8",
     "premium": true,
     "resolution": "720p",
-    "bandwidth": 2480000
+    "bandwidth": 2470000
   },
   {
-    "id": 8110,
+    "id": 8141,
     "name": "Starz West (720p)",
     "logo": "https://i.imgur.com/N7oSm4d.png",
     "country": "US",
@@ -5597,10 +5723,24 @@
     "url": "http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 3780000
+    "bandwidth": 3860000
   },
   {
-    "id": 8111,
+    "id": 8142,
+    "name": "Starz Edge (480p)",
+    "logo": "https://i.imgur.com/MvH3Cz2.png",
+    "country": "US",
+    "countryName": "United States",
+    "flag": "🇺🇸",
+    "language": "Unknown",
+    "category": "Movies",
+    "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8",
+    "premium": true,
+    "resolution": "720p",
+    "bandwidth": 4540000
+  },
+  {
+    "id": 8143,
     "name": "Starz Encore (1080p)",
     "logo": "https://i.imgur.com/5ieoKO1.png",
     "country": "US",
@@ -5610,11 +5750,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8",
     "premium": true,
-    "resolution": "1080p",
-    "bandwidth": 5270000
+    "resolution": "720p",
+    "bandwidth": 1980000
   },
   {
-    "id": 8112,
+    "id": 8144,
     "name": "Sundance TV (1080p) [Not 24/7]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
     "country": "US",
@@ -5628,7 +5768,7 @@
     "bandwidth": 7530000
   },
   {
-    "id": 8113,
+    "id": 8145,
     "name": "Super TV (Italy) (720p)",
     "logo": "https://i.imgur.com/hxF3yhw.png",
     "country": "IT",
@@ -5639,10 +5779,10 @@
     "url": "http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1653948
+    "bandwidth": 1632592
   },
   {
-    "id": 8114,
+    "id": 8146,
     "name": "Survivor (1080p)",
     "logo": "https://i.imgur.com/Zz9SgY8.png",
     "country": "US",
@@ -5656,7 +5796,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8115,
+    "id": 8147,
     "name": "SYFY (1080p)",
     "logo": "https://i.imgur.com/4fMWhUE.png",
     "country": "US",
@@ -5667,10 +5807,10 @@
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 1950000
+    "bandwidth": 1440000
   },
   {
-    "id": 8116,
+    "id": 8148,
     "name": "Tamasha (1082p)",
     "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/f/f2/IRIB_tamashaTV.svg/960px-IRIB_tamashaTV.svg.png",
     "country": "IR",
@@ -5681,10 +5821,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2670000
+    "bandwidth": 2830000
   },
   {
-    "id": 8117,
+    "id": 8149,
     "name": "TCM (Spain) (1080p)",
     "logo": "https://i.imgur.com/juCNJxd.png",
     "country": "ES",
@@ -5695,10 +5835,10 @@
     "url": "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3660000
+    "bandwidth": 4290000
   },
   {
-    "id": 8118,
+    "id": 8150,
     "name": "TCM (United States) (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
     "country": "US",
@@ -5709,10 +5849,10 @@
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 3710000
+    "bandwidth": 3410000
   },
   {
-    "id": 8119,
+    "id": 8151,
     "name": "TCM (United States) West (720p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
     "country": "US",
@@ -5726,7 +5866,7 @@
     "bandwidth": null
   },
   {
-    "id": 8120,
+    "id": 8152,
     "name": "TCM Cinema (1080p)",
     "logo": "https://i.imgur.com/fT4XxM6.png",
     "country": "FR",
@@ -5736,11 +5876,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
     "premium": false,
-    "resolution": "720p",
-    "bandwidth": 5350000
+    "resolution": "1080p",
+    "bandwidth": 4420000
   },
   {
-    "id": 8121,
+    "id": 8153,
     "name": "TCM Middle East (1080p)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
     "country": "US",
@@ -5754,7 +5894,7 @@
     "bandwidth": 3260000
   },
   {
-    "id": 8122,
+    "id": 8154,
     "name": "Telecine Action (1080p)",
     "logo": "https://i.imgur.com/BHYWG0h.png",
     "country": "BR",
@@ -5768,7 +5908,7 @@
     "bandwidth": null
   },
   {
-    "id": 8123,
+    "id": 8155,
     "name": "Telecine Cult",
     "logo": "https://i.imgur.com/6GuHXnr.png",
     "country": "BR",
@@ -5782,7 +5922,7 @@
     "bandwidth": null
   },
   {
-    "id": 8124,
+    "id": 8156,
     "name": "Telecine Fun",
     "logo": "https://i.imgur.com/MO2Ynki.png",
     "country": "BR",
@@ -5796,7 +5936,7 @@
     "bandwidth": null
   },
   {
-    "id": 8125,
+    "id": 8157,
     "name": "Telecine Premium",
     "logo": "https://i.imgur.com/uVFgIr8.png",
     "country": "BR",
@@ -5810,7 +5950,7 @@
     "bandwidth": null
   },
   {
-    "id": 8126,
+    "id": 8158,
     "name": "Telecine Touch",
     "logo": "https://i.imgur.com/Nky0hRo.png",
     "country": "BR",
@@ -5824,7 +5964,7 @@
     "bandwidth": null
   },
   {
-    "id": 8127,
+    "id": 8159,
     "name": "TF1 Series Films (1080p)",
     "logo": "https://i.imgur.com/4CJIDKQ.png",
     "country": "FR",
@@ -5838,7 +5978,7 @@
     "bandwidth": 8192000
   },
   {
-    "id": 8128,
+    "id": 8160,
     "name": "Thalaa TV (1080p)",
     "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png",
     "country": "IN",
@@ -5852,7 +5992,7 @@
     "bandwidth": 4275120
   },
   {
-    "id": 8129,
+    "id": 8161,
     "name": "The Asylum (1080p)",
     "logo": "https://i.imgur.com/dx9tt1B.png",
     "country": "US",
@@ -5866,7 +6006,7 @@
     "bandwidth": 6709560
   },
   {
-    "id": 8130,
+    "id": 8162,
     "name": "The Bob Ross Channel (1080p)",
     "logo": "",
     "country": "US",
@@ -5880,7 +6020,7 @@
     "bandwidth": 4362312
   },
   {
-    "id": 8131,
+    "id": 8163,
     "name": "The Loop (1080p)",
     "logo": "https://i.imgur.com/iyYLuJj.png",
     "country": "US",
@@ -5891,10 +6031,10 @@
     "url": "https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2740000
+    "bandwidth": 2770000
   },
   {
-    "id": 8132,
+    "id": 8164,
     "name": "The Movie Channel (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png",
     "country": "US",
@@ -5905,10 +6045,10 @@
     "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 8410000
+    "bandwidth": 8560000
   },
   {
-    "id": 8133,
+    "id": 8165,
     "name": "The Movie Club +2 (1080p)",
     "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png",
     "country": "IN",
@@ -5922,7 +6062,7 @@
     "bandwidth": 4650800
   },
   {
-    "id": 8134,
+    "id": 8166,
     "name": "The Walking Dead Universe (1080p)",
     "logo": "https://i.imgur.com/IwJ5Pnc.png",
     "country": "US",
@@ -5936,7 +6076,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 8135,
+    "id": 8167,
     "name": "This Old House (1080p)",
     "logo": "https://i.imgur.com/nrVLyE6.png",
     "country": "US",
@@ -5950,7 +6090,7 @@
     "bandwidth": 4403200
   },
   {
-    "id": 8136,
+    "id": 8168,
     "name": "Tiny House Nation (1080p)",
     "logo": "https://i.imgur.com/ai1P06C.png",
     "country": "US",
@@ -5964,7 +6104,7 @@
     "bandwidth": 4362312
   },
   {
-    "id": 8137,
+    "id": 8169,
     "name": "Tlnovelas Latin America (1080p)",
     "logo": "https://i.imgur.com/Rvm38Mu.png",
     "country": "MX",
@@ -5975,10 +6115,10 @@
     "url": "http://138.121.15.230:9002/TELENOVELAS/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3460000
+    "bandwidth": 2660000
   },
   {
-    "id": 8138,
+    "id": 8170,
     "name": "TNT Novelas (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
     "country": "US",
@@ -5989,10 +6129,10 @@
     "url": "http://190.93.224.42/TNT-NOVELAS/index.m3u8",
     "premium": true,
     "resolution": "1080p",
-    "bandwidth": 1590000
+    "bandwidth": 1880000
   },
   {
-    "id": 8139,
+    "id": 8171,
     "name": "Todo Novelas (1080p)",
     "logo": "https://i.imgur.com/NuYwGok.png",
     "country": "ES",
@@ -6006,7 +6146,7 @@
     "bandwidth": 5038648
   },
   {
-    "id": 8140,
+    "id": 8172,
     "name": "Tolly TV (1080p)",
     "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png",
     "country": "IN",
@@ -6020,7 +6160,7 @@
     "bandwidth": 4275120
   },
   {
-    "id": 8141,
+    "id": 8173,
     "name": "Tribeca Channel (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/JCpFAll.png",
     "country": "US",
@@ -6034,7 +6174,7 @@
     "bandwidth": 7619040
   },
   {
-    "id": 8142,
+    "id": 8174,
     "name": "True Crime (1080p)",
     "logo": "https://i.imgur.com/LK2NFst.png",
     "country": "UK",
@@ -6048,7 +6188,7 @@
     "bandwidth": 4730000
   },
   {
-    "id": 8143,
+    "id": 8175,
     "name": "True Crime Network (1080p) [Geo-blocked]",
     "logo": "https://www.truecrimenetworktv.com/sites/all/themes/jntheme/images/tcnetwork-logo-main.png",
     "country": "US",
@@ -6062,7 +6202,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8144,
+    "id": 8176,
     "name": "TV4 Film (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/ac/TV4_Film_Logo_2023.svg",
     "country": "SE",
@@ -6072,11 +6212,11 @@
     "category": "Movies",
     "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_film/index.m3u8",
     "premium": false,
-    "resolution": "1080p",
-    "bandwidth": 4900000
+    "resolution": "720p",
+    "bandwidth": 3980000
   },
   {
-    "id": 8145,
+    "id": 8177,
     "name": "TV1000 Russian Kino Global",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png",
     "country": "RU",
@@ -6090,7 +6230,7 @@
     "bandwidth": null
   },
   {
-    "id": 8146,
+    "id": 8178,
     "name": "TV Series (480p)",
     "logo": "https://i.imgur.com/Ff5mj0o.png",
     "country": "BR",
@@ -6104,7 +6244,7 @@
     "bandwidth": null
   },
   {
-    "id": 8147,
+    "id": 8179,
     "name": "TVCARiB Cinema (720p) [Not 24/7]",
     "logo": "https://i.imgur.com/fvGlwKo.png",
     "country": "SX",
@@ -6118,7 +6258,7 @@
     "bandwidth": 1790800
   },
   {
-    "id": 8148,
+    "id": 8180,
     "name": "TVE Star (576p)",
     "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
     "country": "ES",
@@ -6132,7 +6272,7 @@
     "bandwidth": null
   },
   {
-    "id": 8149,
+    "id": 8181,
     "name": "TVE Star HD (1080p)",
     "logo": "https://i.ibb.co/j98NY8Mr/starcolor.png",
     "country": "ES",
@@ -6146,7 +6286,7 @@
     "bandwidth": null
   },
   {
-    "id": 8150,
+    "id": 8182,
     "name": "TVI Ficcao (720p)",
     "logo": "https://cdn.iol.pt/img/logostvi/branco/tvificcao.png",
     "country": "PT",
@@ -6160,7 +6300,7 @@
     "bandwidth": 2309018
   },
   {
-    "id": 8151,
+    "id": 8183,
     "name": "Tvoye Kino Action",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
     "country": "UA",
@@ -6174,7 +6314,7 @@
     "bandwidth": null
   },
   {
-    "id": 8152,
+    "id": 8184,
     "name": "Tvoye Kino Hit",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
     "country": "UA",
@@ -6188,7 +6328,7 @@
     "bandwidth": null
   },
   {
-    "id": 8153,
+    "id": 8185,
     "name": "Tvoye Kino Relax",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
     "country": "UA",
@@ -6202,7 +6342,7 @@
     "bandwidth": null
   },
   {
-    "id": 8154,
+    "id": 8186,
     "name": "Universal Cinema (1080p)",
     "logo": "https://i.imgur.com/XxfET68.png",
     "country": "US",
@@ -6216,7 +6356,7 @@
     "bandwidth": null
   },
   {
-    "id": 8155,
+    "id": 8187,
     "name": "Unsolved Mysteries (720p)",
     "logo": "https://i.imgur.com/De3khrX.png",
     "country": "US",
@@ -6230,7 +6370,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 8156,
+    "id": 8188,
     "name": "V Film Hits (1080p)",
     "logo": "https://i.imgur.com/ga6EOsb.png",
     "country": "SE",
@@ -6241,10 +6381,10 @@
     "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_film_hits/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3970000
+    "bandwidth": 3530000
   },
   {
-    "id": 8157,
+    "id": 8189,
     "name": "V Series (1080p)",
     "logo": "https://i.imgur.com/IXWuXB0.png",
     "country": "SE",
@@ -6255,10 +6395,10 @@
     "url": "http://edge02.cdn.omxx.net/live/se/se/unit/v_series/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3540000
+    "bandwidth": 4060000
   },
   {
-    "id": 8158,
+    "id": 8190,
     "name": "Viasat Epic Drama Czechia",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
     "country": "UK",
@@ -6272,7 +6412,7 @@
     "bandwidth": null
   },
   {
-    "id": 8159,
+    "id": 8191,
     "name": "Viasat Epic Drama Romania (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Viasat_Epic_Drama_2026.svg",
     "country": "UK",
@@ -6286,7 +6426,7 @@
     "bandwidth": 1890000
   },
   {
-    "id": 8160,
+    "id": 8192,
     "name": "Viasat Kino (Romania) (576i)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
     "country": "RO",
@@ -6297,10 +6437,10 @@
     "url": "http://91.235.165.117:8001/play/a055/index.m3u8",
     "premium": false,
     "resolution": "Unknown",
-    "bandwidth": 4185000
+    "bandwidth": 3985000
   },
   {
-    "id": 8161,
+    "id": 8193,
     "name": "viju TV1000 action HD (1080p)",
     "logo": "https://i.imgur.com/TMmyuzh.png",
     "country": "RU",
@@ -6311,10 +6451,10 @@
     "url": "http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 5790000
+    "bandwidth": 5810000
   },
   {
-    "id": 8162,
+    "id": 8194,
     "name": "Viva Telenovelas (1080p)",
     "logo": "https://static.g-cdn.app/streams/viva-il.png",
     "country": "IL",
@@ -6328,7 +6468,7 @@
     "bandwidth": 5628000
   },
   {
-    "id": 8163,
+    "id": 8195,
     "name": "Warner Channel Colombia (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
     "country": "US",
@@ -6339,10 +6479,10 @@
     "url": "http://38.134.250.110:8000/play/a029/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2958000
+    "bandwidth": 3083000
   },
   {
-    "id": 8164,
+    "id": 8196,
     "name": "Warner Channel Mexico (1080p) [Geo-blocked]",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
     "country": "US",
@@ -6353,10 +6493,10 @@
     "url": "http://15.204.246.24:8080/WarnerChannelHD/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2440000
+    "bandwidth": 2530000
   },
   {
-    "id": 8165,
+    "id": 8197,
     "name": "Warner Channel South",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
     "country": "US",
@@ -6370,7 +6510,7 @@
     "bandwidth": null
   },
   {
-    "id": 8166,
+    "id": 8198,
     "name": "Warner TV (Czech Republic)",
     "logo": "https://static.wikia.nocookie.net/logopedia/images/c/c7/WarnerTV_2021.svg/revision/latest/scale-to-width-down/1000?cb=20230818123400",
     "country": "CZ",
@@ -6384,7 +6524,7 @@
     "bandwidth": null
   },
   {
-    "id": 8167,
+    "id": 8199,
     "name": "Warner TV (France)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
     "country": "FR",
@@ -6395,10 +6535,10 @@
     "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 4740000
+    "bandwidth": 4810000
   },
   {
-    "id": 8168,
+    "id": 8200,
     "name": "Warner TV (Romania) (576i)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
     "country": "RO",
@@ -6409,10 +6549,10 @@
     "url": "http://91.235.165.117:8001/play/a08h/index.m3u8",
     "premium": false,
     "resolution": "Unknown",
-    "bandwidth": 4213000
+    "bandwidth": 4258000
   },
   {
-    "id": 8169,
+    "id": 8201,
     "name": "Warner TV Asia (720p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
     "country": "US",
@@ -6426,7 +6566,7 @@
     "bandwidth": 3782415
   },
   {
-    "id": 8170,
+    "id": 8202,
     "name": "Watch it Scream! (720p)",
     "logo": "https://i.imgur.com/bz3Caum.png",
     "country": "US",
@@ -6437,10 +6577,10 @@
     "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246",
     "premium": false,
     "resolution": "720p",
-    "bandwidth": 4114380
+    "bandwidth": 2809375
   },
   {
-    "id": 8171,
+    "id": 8203,
     "name": "We TV (1080p)",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Wetv-july-2024-logo.svg/3840px-Wetv-july-2024-logo.svg.png",
     "country": "US",
@@ -6451,10 +6591,10 @@
     "url": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 3310000
+    "bandwidth": 3680000
   },
   {
-    "id": 8172,
+    "id": 8204,
     "name": "wedotv Movies UK (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/GYw6dpI.png",
     "country": "CH",
@@ -6468,7 +6608,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8173,
+    "id": 8205,
     "name": "Whiplash Cinema (480p)",
     "logo": "https://whiplash.cc/assets/img/channels/whiplashcinema.png",
     "country": "US",
@@ -6482,7 +6622,7 @@
     "bandwidth": 9150000
   },
   {
-    "id": 8174,
+    "id": 8206,
     "name": "Wu Tang Collection (720p)",
     "logo": "https://i.imgur.com/sz55sBl.png",
     "country": "US",
@@ -6496,7 +6636,7 @@
     "bandwidth": 5000000
   },
   {
-    "id": 8175,
+    "id": 8207,
     "name": "XPTV US (720p)",
     "logo": "https://i.imgur.com/1m7kDmc.png",
     "country": "ES",
@@ -6510,7 +6650,7 @@
     "bandwidth": 2500000
   },
   {
-    "id": 8176,
+    "id": 8208,
     "name": "Xtrema Accion",
     "logo": "https://i.imgur.com/z5NwizH.png",
     "country": "AR",
@@ -6524,7 +6664,7 @@
     "bandwidth": null
   },
   {
-    "id": 8177,
+    "id": 8209,
     "name": "Xtrema Cine Clasico",
     "logo": "https://i.imgur.com/j91M4Yf.png",
     "country": "AR",
@@ -6538,7 +6678,7 @@
     "bandwidth": null
   },
   {
-    "id": 8178,
+    "id": 8210,
     "name": "Xtrema Terror",
     "logo": "https://i.imgur.com/FcaTUym.png",
     "country": "AR",
@@ -6552,7 +6692,7 @@
     "bandwidth": null
   },
   {
-    "id": 8179,
+    "id": 8211,
     "name": "ZB Cinema (1080p)",
     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
     "country": "IN",
@@ -6563,10 +6703,10 @@
     "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
     "premium": false,
     "resolution": "1080p",
-    "bandwidth": 2230000
+    "bandwidth": 2280000
   },
   {
-    "id": 8180,
+    "id": 8212,
     "name": "Zee Action (576p)",
     "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540",
     "country": "IN",
@@ -6580,7 +6720,7 @@
     "bandwidth": null
   },
   {
-    "id": 8181,
+    "id": 8213,
     "name": "Zee Aflam (1080p) [Geo-blocked]",
     "logo": "https://i.imgur.com/ZxknutA.png",
     "country": "AE",
@@ -6594,7 +6734,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8182,
+    "id": 8214,
     "name": "Zee Cinema HD (1080p)",
     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
     "country": "IN",
@@ -6608,7 +6748,7 @@
     "bandwidth": 140800
   },
   {
-    "id": 8183,
+    "id": 8215,
     "name": "Pluto TV Spotlight",
     "logo": "https://i.imgur.com/AogTmZc.png",
     "country": "XX",
@@ -6622,7 +6762,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8184,
+    "id": 8216,
     "name": "Pluto TV Action",
     "logo": "https://i.imgur.com/g8PCdh6.png",
     "country": "XX",
@@ -6636,7 +6776,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8185,
+    "id": 8217,
     "name": "Pluto TV Comedy",
     "logo": "https://i.imgur.com/Pjs4lgs.png",
     "country": "XX",
@@ -6650,7 +6790,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8186,
+    "id": 8218,
     "name": "Pluto TV Drama",
     "logo": "https://i.imgur.com/B9srooj.png",
     "country": "XX",
@@ -6664,7 +6804,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8187,
+    "id": 8219,
     "name": "Pluto TV Fantastic",
     "logo": "https://i.imgur.com/dOfXc5w.png",
     "country": "XX",
@@ -6678,7 +6818,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8188,
+    "id": 8220,
     "name": "Pluto TV Romance",
     "logo": "https://i.imgur.com/j6livg0.png",
     "country": "XX",
@@ -6692,7 +6832,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8189,
+    "id": 8221,
     "name": "Pluto TV Crime Movies",
     "logo": "https://i.imgur.com/PlAQrIb.png",
     "country": "XX",
@@ -6706,7 +6846,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8190,
+    "id": 8222,
     "name": "Pluto TV Thrillers",
     "logo": "https://i.imgur.com/jyiFzG4.png",
     "country": "XX",
@@ -6720,7 +6860,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8191,
+    "id": 8223,
     "name": "Pluto TV Horror",
     "logo": "https://i.imgur.com/An93hAh.png",
     "country": "XX",
@@ -6734,7 +6874,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8192,
+    "id": 8224,
     "name": "Pluto TV Terror",
     "logo": "https://i.imgur.com/JLgn5jC.png",
     "country": "XX",
@@ -6748,7 +6888,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8193,
+    "id": 8225,
     "name": "Black Cinema",
     "logo": "https://i.imgur.com/Zh1QGW9.png",
     "country": "XX",
@@ -6762,7 +6902,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8194,
+    "id": 8226,
     "name": "Pluto TV Staff Picks",
     "logo": "https://i.imgur.com/DFDHAT8.png",
     "country": "XX",
@@ -6776,7 +6916,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8195,
+    "id": 8227,
     "name": "Pluto TV Documentaries",
     "logo": "https://i.imgur.com/Mr4ZsNZ.png",
     "country": "XX",
@@ -6790,7 +6930,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8196,
+    "id": 8228,
     "name": "90s Throwback",
     "logo": "https://i.imgur.com/sI1o3uK.png",
     "country": "XX",
@@ -6804,7 +6944,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8197,
+    "id": 8229,
     "name": "80s Rewind",
     "logo": "https://i.imgur.com/0FaLAhK.png",
     "country": "XX",
@@ -6818,7 +6958,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8198,
+    "id": 8230,
     "name": "70s Cinema",
     "logo": "https://i.imgur.com/wk9Baz9.png",
     "country": "XX",
@@ -6832,7 +6972,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8199,
+    "id": 8231,
     "name": "Paramount Movie Channel",
     "logo": "https://i.imgur.com/CfqRav0.png",
     "country": "XX",
@@ -6846,7 +6986,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8200,
+    "id": 8232,
     "name": "Pluto TV Westerns",
     "logo": "https://i.imgur.com/79R7m0b.png",
     "country": "XX",
@@ -6860,7 +7000,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8201,
+    "id": 8233,
     "name": "Classic Movies",
     "logo": "https://i.imgur.com/feWPHep.png",
     "country": "XX",
@@ -6874,7 +7014,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8202,
+    "id": 8234,
     "name": "Pluto TV Cult Films",
     "logo": "https://i.imgur.com/kD3SkoC.png",
     "country": "XX",
@@ -6888,7 +7028,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8203,
+    "id": 8235,
     "name": "Flicks of Fury",
     "logo": "https://i.imgur.com/yhyzBfb.png",
     "country": "XX",
@@ -6902,7 +7042,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8204,
+    "id": 8236,
     "name": "The Asylum",
     "logo": "https://i.imgur.com/rOxQfdG.png",
     "country": "XX",
@@ -6916,7 +7056,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8205,
+    "id": 8237,
     "name": "Action Hollywood Movies",
     "logo": "",
     "country": "XX",
@@ -6930,7 +7070,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 8206,
+    "id": 8238,
     "name": "Euronews in diretta",
     "logo": "https://i.imgur.com/DUUxsO7.jpeg",
     "country": "XX",
@@ -6944,7 +7084,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8207,
+    "id": 8239,
     "name": "People Are Awesome",
     "logo": "https://i.imgur.com/xwz9zKk.jpeg",
     "country": "XX",
@@ -6958,7 +7098,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 8208,
+    "id": 8240,
     "name": "BBC Drama",
     "logo": "https://i.imgur.com/hY1M4hL.jpg",
     "country": "XX",
@@ -6972,7 +7112,7 @@
     "bandwidth": 6046040
   },
   {
-    "id": 8209,
+    "id": 8241,
     "name": "Televisa Telenovelas",
     "logo": "https://i.imgur.com/GaJIRN3.jpg",
     "country": "XX",
@@ -6986,7 +7126,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 8210,
+    "id": 8242,
     "name": "SportOutdoor.tv",
     "logo": "https://i.imgur.com/fwOuEBl.png",
     "country": "XX",
@@ -7000,7 +7140,7 @@
     "bandwidth": 3072000
   },
   {
-    "id": 8211,
+    "id": 8243,
     "name": "duckTV",
     "logo": "https://i.imgur.com/BKoAJZV.jpeg",
     "country": "XX",
@@ -7014,7 +7154,7 @@
     "bandwidth": 3200000
   },
   {
-    "id": 8212,
+    "id": 8244,
     "name": "Vevo Pop",
     "logo": "https://i.imgur.com/DPqMpQC.png",
     "country": "XX",
@@ -7028,7 +7168,7 @@
     "bandwidth": 5287612
   },
   {
-    "id": 8213,
+    "id": 8245,
     "name": "Radio Italia Trend",
     "logo": "https://i.imgur.com/ecpfn3e.png",
     "country": "XX",
@@ -7042,7 +7182,7 @@
     "bandwidth": 3572800
   },
   {
-    "id": 8214,
+    "id": 8246,
     "name": "Trace Latina Ⓖ",
     "logo": "https://i.imgur.com/GHbz8wd.png",
     "country": "XX",
@@ -7056,7 +7196,7 @@
     "bandwidth": 4716800
   },
   {
-    "id": 8215,
+    "id": 8247,
     "name": "Trace Urban Ⓖ",
     "logo": "https://i.imgur.com/PAx9qj8.png",
     "country": "XX",
@@ -7070,7 +7210,7 @@
     "bandwidth": 5288800
   },
   {
-    "id": 8216,
+    "id": 8248,
     "name": "VH1+ Girl Power! – Pluto TV",
     "logo": "https://i.imgur.com/Z4t6fdU.png",
     "country": "XX",
@@ -7084,7 +7224,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8217,
+    "id": 8249,
     "name": "Car Chase – Pluto TV",
     "logo": "https://i.imgur.com/F1jXkhK.png",
     "country": "XX",
@@ -7098,7 +7238,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8218,
+    "id": 8250,
     "name": "Monster Jam – Pluto TV",
     "logo": "https://i.imgur.com/jxGhINd.png",
     "country": "XX",
@@ -7112,7 +7252,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8219,
+    "id": 8251,
     "name": "MacGyver – Pluto TV",
     "logo": "https://i.imgur.com/bz9IwWU.png",
     "country": "XX",
@@ -7126,7 +7266,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8220,
+    "id": 8252,
     "name": "Settimo Cielo – Pluto TV",
     "logo": "https://i.imgur.com/TC5lo6r.png",
     "country": "XX",
@@ -7140,7 +7280,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8221,
+    "id": 8253,
     "name": "BBC Drama – Pluto TV",
     "logo": "https://i.imgur.com/CrAqXHJ.png",
     "country": "XX",
@@ -7154,7 +7294,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8222,
+    "id": 8254,
     "name": "Le sorelle mcleod – Pluto TV",
     "logo": "https://i.imgur.com/P310ryf.png",
     "country": "XX",
@@ -7168,7 +7308,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8223,
+    "id": 8255,
     "name": "Autostop per il cielo – Pluto TV",
     "logo": "https://i.imgur.com/rpC1qk7.png",
     "country": "XX",
@@ -7182,7 +7322,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8224,
+    "id": 8256,
     "name": "Renegade – Pluto TV",
     "logo": "https://i.imgur.com/Qsd9wuS.png",
     "country": "XX",
@@ -7196,7 +7336,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8225,
+    "id": 8257,
     "name": "Serie – Pluto TV",
     "logo": "https://i.imgur.com/CHBhRZr.png",
     "country": "XX",
@@ -7210,7 +7350,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8226,
+    "id": 8258,
     "name": "Film – Pluto TV",
     "logo": "https://i.imgur.com/QeFc7F3.png",
     "country": "XX",
@@ -7224,7 +7364,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8227,
+    "id": 8259,
     "name": "Film Azione – Pluto TV",
     "logo": "https://i.imgur.com/ZmAuf3H.png",
     "country": "XX",
@@ -7238,7 +7378,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8228,
+    "id": 8260,
     "name": "Film Thriller – Pluto TV",
     "logo": "https://i.imgur.com/hIWMGRW.png",
     "country": "XX",
@@ -7252,7 +7392,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8229,
+    "id": 8261,
     "name": "Horror – Pluto TV",
     "logo": "https://i.imgur.com/zhoHRSE.png",
     "country": "XX",
@@ -7266,7 +7406,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8230,
+    "id": 8262,
     "name": "Western – Pluto TV",
     "logo": "https://i.imgur.com/6vmgQBl.png",
     "country": "XX",
@@ -7280,7 +7420,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8231,
+    "id": 8263,
     "name": "Film Classici – Pluto TV",
     "logo": "https://i.imgur.com/jNyZPLV.png",
     "country": "XX",
@@ -7294,7 +7434,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8232,
+    "id": 8264,
     "name": "Cinema Italiano – Pluto TV",
     "logo": "https://i.imgur.com/drDX5DC.png",
     "country": "XX",
@@ -7308,7 +7448,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8233,
+    "id": 8265,
     "name": "Totò – Pluto TV",
     "logo": "https://i.imgur.com/wLDteJZ.png",
     "country": "XX",
@@ -7322,7 +7462,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8234,
+    "id": 8266,
     "name": "Film Romantici – Pluto TV",
     "logo": "https://i.imgur.com/KxPsLG3.png",
     "country": "XX",
@@ -7336,7 +7476,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8235,
+    "id": 8267,
     "name": "Christmas – Pluto TV",
     "logo": "https://i.imgur.com/tQ8lN30.png",
     "country": "XX",
@@ -7350,7 +7490,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8236,
+    "id": 8268,
     "name": "Film Drama – Pluto TV",
     "logo": "https://i.imgur.com/X8jimKP.png",
     "country": "XX",
@@ -7364,7 +7504,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8237,
+    "id": 8269,
     "name": "Film Commedia – Pluto TV",
     "logo": "https://i.imgur.com/cSKaVHW.png",
     "country": "XX",
@@ -7378,7 +7518,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8238,
+    "id": 8270,
     "name": "East is East – Pluto TV",
     "logo": "https://i.imgur.com/iPGv82f.png",
     "country": "XX",
@@ -7392,7 +7532,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8239,
+    "id": 8271,
     "name": "The Asylum – Pluto TV",
     "logo": "https://i.imgur.com/S2jlaiJ.png",
     "country": "XX",
@@ -7406,7 +7546,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8240,
+    "id": 8272,
     "name": "Star Trek: The Original Series – Pluto TV",
     "logo": "https://i.imgur.com/VnUrFqB.png",
     "country": "XX",
@@ -7420,7 +7560,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8241,
+    "id": 8273,
     "name": "Doctor Who – Pluto TV",
     "logo": "https://i.imgur.com/oewPc3b.png",
     "country": "XX",
@@ -7434,7 +7574,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8242,
+    "id": 8274,
     "name": "Sci-Fi – Pluto TV",
     "logo": "https://i.imgur.com/5B94N8g.png",
     "country": "XX",
@@ -7448,7 +7588,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8243,
+    "id": 8275,
     "name": "Mutant X – Pluto TV",
     "logo": "https://i.imgur.com/SptYKFI.png",
     "country": "XX",
@@ -7462,7 +7602,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8244,
+    "id": 8276,
     "name": "Andromeda – Pluto TV",
     "logo": "https://i.imgur.com/2HFhwX9.png",
     "country": "XX",
@@ -7476,7 +7616,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8245,
+    "id": 8277,
     "name": "Sanctuary – Pluto TV",
     "logo": "https://i.imgur.com/iYyijeJ.png",
     "country": "XX",
@@ -7490,7 +7630,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8246,
+    "id": 8278,
     "name": "Forensic Files – Pluto TV",
     "logo": "https://i.imgur.com/hF5maH7.png",
     "country": "XX",
@@ -7504,7 +7644,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8247,
+    "id": 8279,
     "name": "Squadra Speciale Cobra 11 – Pluto TV",
     "logo": "https://i.imgur.com/HtDoAF2.png",
     "country": "XX",
@@ -7518,7 +7658,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8248,
+    "id": 8280,
     "name": "Crime – Pluto TV",
     "logo": "https://i.imgur.com/WRMGIdb.png",
     "country": "XX",
@@ -7532,7 +7672,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8249,
+    "id": 8281,
     "name": "Mai dire sì – Pluto TV",
     "logo": "https://i.imgur.com/yIMyhSN.png",
     "country": "XX",
@@ -7546,7 +7686,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8250,
+    "id": 8282,
     "name": "Consulenze illegali – Pluto TV",
     "logo": "https://i.imgur.com/AoOiYJX.png",
     "country": "XX",
@@ -7560,7 +7700,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8251,
+    "id": 8283,
     "name": "Il banco dei pugni – Pluto TV",
     "logo": "https://i.imgur.com/2Lj1sdf.png",
     "country": "XX",
@@ -7574,7 +7714,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8252,
+    "id": 8284,
     "name": "Affare Fatto – Pluto TV",
     "logo": "https://i.imgur.com/BuGkGsL.png",
     "country": "XX",
@@ -7588,7 +7728,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8253,
+    "id": 8285,
     "name": "Catfish – Pluto TV",
     "logo": "https://i.imgur.com/KajHKoP.png",
     "country": "XX",
@@ -7602,7 +7742,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8254,
+    "id": 8286,
     "name": "Il Testimone – Pluto TV",
     "logo": "https://i.imgur.com/9NXL9kY.png",
     "country": "XX",
@@ -7616,7 +7756,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8255,
+    "id": 8287,
     "name": "Case Pazzesche – Pluto TV",
     "logo": "https://i.imgur.com/v8IDWwX.png",
     "country": "XX",
@@ -7630,7 +7770,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8256,
+    "id": 8288,
     "name": "Geordie Shore – Pluto TV",
     "logo": "https://i.imgur.com/y0fkHVi.png",
     "country": "XX",
@@ -7644,7 +7784,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8257,
+    "id": 8289,
     "name": "Ex on the beach – Pluto TV",
     "logo": "https://i.imgur.com/IONkdyk.png",
     "country": "XX",
@@ -7658,7 +7798,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8258,
+    "id": 8290,
     "name": "#Riccanza – Pluto TV",
     "logo": "https://i.imgur.com/oBpcWEm.png",
     "country": "XX",
@@ -7672,7 +7812,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8259,
+    "id": 8291,
     "name": "The Hills – Pluto TV",
     "logo": "https://i.imgur.com/9SRojGx.png",
     "country": "XX",
@@ -7686,7 +7826,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8260,
+    "id": 8292,
     "name": "Reality – Pluto TV",
     "logo": "https://i.imgur.com/tPEOeTk.png",
     "country": "XX",
@@ -7700,7 +7840,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8261,
+    "id": 8293,
     "name": "Made – Pluto TV",
     "logo": "https://i.imgur.com/dguQsJ7.png",
     "country": "XX",
@@ -7714,7 +7854,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8262,
+    "id": 8294,
     "name": "16 anni e incinta – Pluto TV",
     "logo": "https://i.imgur.com/4BHrbP7.png",
     "country": "XX",
@@ -7728,7 +7868,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8263,
+    "id": 8295,
     "name": "Teen Mom – Pluto TV",
     "logo": "https://i.imgur.com/LdiTgeW.png",
     "country": "XX",
@@ -7742,7 +7882,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8264,
+    "id": 8296,
     "name": "Jersey Shore – Pluto TV",
     "logo": "https://i.imgur.com/HIlmQEy.png",
     "country": "XX",
@@ -7756,7 +7896,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8265,
+    "id": 8297,
     "name": "Top Gear – Pluto TV",
     "logo": "https://i.imgur.com/ZZo7DXQ.png",
     "country": "XX",
@@ -7770,7 +7910,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8266,
+    "id": 8298,
     "name": "Pimp My Ride – Pluto TV",
     "logo": "https://i.imgur.com/GC2wj2K.png",
     "country": "XX",
@@ -7784,7 +7924,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8267,
+    "id": 8299,
     "name": "World poker tour – Pluto TV",
     "logo": "https://i.imgur.com/AF1ON8u.png",
     "country": "XX",
@@ -7798,7 +7938,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8268,
+    "id": 8300,
     "name": "PFL MMA – Pluto TV",
     "logo": "https://i.imgur.com/zScgLTv.png",
     "country": "XX",
@@ -7812,7 +7952,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8269,
+    "id": 8301,
     "name": "Robot Wars by MECH+ – Pluto TV",
     "logo": "https://i.imgur.com/vGqha3k.png",
     "country": "XX",
@@ -7826,7 +7966,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8270,
+    "id": 8302,
     "name": "Ultimate Classic Wrestling – Pluto TV",
     "logo": "https://i.imgur.com/QVN5qv3.png",
     "country": "XX",
@@ -7840,7 +7980,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8271,
+    "id": 8303,
     "name": "The Boat Show – Pluto TV",
     "logo": "https://i.imgur.com/aDcwRvj.png",
     "country": "XX",
@@ -7854,7 +7994,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8272,
+    "id": 8304,
     "name": "Unbeaten Sports – Pluto TV",
     "logo": "https://i.imgur.com/UAiv612.png",
     "country": "XX",
@@ -7868,7 +8008,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8273,
+    "id": 8305,
     "name": "Sport – Pluto TV",
     "logo": "https://i.imgur.com/o2psAYW.png",
     "country": "XX",
@@ -7882,7 +8022,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8274,
+    "id": 8306,
     "name": "Ridiculousness – Pluto TV",
     "logo": "https://i.imgur.com/Yyj3Dm6.png",
     "country": "XX",
@@ -7896,7 +8036,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8275,
+    "id": 8307,
     "name": "Scherzi e risate – Pluto TV",
     "logo": "https://i.imgur.com/kPxGzPI.png",
     "country": "XX",
@@ -7910,7 +8050,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8276,
+    "id": 8308,
     "name": "Fail army – Pluto TV",
     "logo": "https://i.imgur.com/SqRDd2U.png",
     "country": "XX",
@@ -7924,7 +8064,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8277,
+    "id": 8309,
     "name": "People are awesome – Pluto TV",
     "logo": "https://i.imgur.com/jn0OeWv.png",
     "country": "XX",
@@ -7938,7 +8078,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8278,
+    "id": 8310,
     "name": "The pet collective – Pluto TV",
     "logo": "https://i.imgur.com/034PrSz.png",
     "country": "XX",
@@ -7952,7 +8092,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8279,
+    "id": 8311,
     "name": "Just for laughs – Pluto TV",
     "logo": "https://i.imgur.com/VvEz0XX.png",
     "country": "XX",
@@ -7966,7 +8106,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8280,
+    "id": 8312,
     "name": "South Park – Pluto TV",
     "logo": "https://i.imgur.com/06wIdRV.png",
     "country": "XX",
@@ -7980,7 +8120,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8281,
+    "id": 8313,
     "name": "Super! Spongebob – Pluto TV",
     "logo": "https://i.imgur.com/vFiwODM.png",
     "country": "XX",
@@ -7994,7 +8134,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8282,
+    "id": 8314,
     "name": "Due Fantagenitori – Pluto TV",
     "logo": "https://i.imgur.com/HOvLgGK.png",
     "country": "XX",
@@ -8008,7 +8148,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8283,
+    "id": 8315,
     "name": "Yu-Gi-Oh! – Pluto TV",
     "logo": "https://i.imgur.com/rmzSC1C.png",
     "country": "XX",
@@ -8022,7 +8162,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8284,
+    "id": 8316,
     "name": "Anime – Pluto TV",
     "logo": "https://i.imgur.com/rhVF0eC.png",
     "country": "XX",
@@ -8036,7 +8176,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8285,
+    "id": 8317,
     "name": "Avatar – Pluto TV",
     "logo": "https://i.imgur.com/KDSStnJ.png",
     "country": "XX",
@@ -8050,7 +8190,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8286,
+    "id": 8318,
     "name": "Inazuma Eleven – Pluto TV",
     "logo": "https://i.imgur.com/2u1ic6X.png",
     "country": "XX",
@@ -8064,7 +8204,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8287,
+    "id": 8319,
     "name": "Super! Rugrats – Pluto TV",
     "logo": "https://i.imgur.com/QqMQZte.png",
     "country": "XX",
@@ -8078,7 +8218,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8288,
+    "id": 8320,
     "name": "Teenage Mutant Ninja Turtles – Pluto TV",
     "logo": "https://i.imgur.com/bAnyjH7.png",
     "country": "XX",
@@ -8092,7 +8232,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8289,
+    "id": 8321,
     "name": "Super! Icarly – Pluto TV",
     "logo": "https://i.imgur.com/Mhl252U.png",
     "country": "XX",
@@ -8106,7 +8246,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8290,
+    "id": 8322,
     "name": "Super! Victorious – Pluto TV",
     "logo": "https://i.imgur.com/ArXLm5R.png",
     "country": "XX",
@@ -8120,7 +8260,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8291,
+    "id": 8323,
     "name": "Super! Zoey 101 – Pluto TV",
     "logo": "https://i.imgur.com/7FCQb1G.png",
     "country": "XX",
@@ -8134,7 +8274,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8292,
+    "id": 8324,
     "name": "Super! POP – Pluto TV",
     "logo": "https://i.imgur.com/jlz31HP.png",
     "country": "XX",
@@ -8148,7 +8288,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8293,
+    "id": 8325,
     "name": "Super! Gaming – Pluto TV",
     "logo": "https://i.imgur.com/UB7xHRQ.png",
     "country": "XX",
@@ -8162,7 +8302,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8294,
+    "id": 8326,
     "name": "Super! Girl Power – Pluto TV",
     "logo": "https://i.imgur.com/lzgp9GM.png",
     "country": "XX",
@@ -8176,7 +8316,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8295,
+    "id": 8327,
     "name": "Super! Intervallo – Pluto TV",
     "logo": "https://i.imgur.com/jl7ZvE5.png",
     "country": "XX",
@@ -8190,7 +8330,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8296,
+    "id": 8328,
     "name": "Super! Spyders – Pluto TV",
     "logo": "https://i.imgur.com/n89yuZh.png",
     "country": "XX",
@@ -8204,7 +8344,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8297,
+    "id": 8329,
     "name": "Kids – Pluto TV",
     "logo": "https://i.imgur.com/ybd7A0r.png",
     "country": "XX",
@@ -8218,7 +8358,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8298,
+    "id": 8330,
     "name": "Kids Ukraine – Pluto TV",
     "logo": "https://i.imgur.com/MrIlypV.png",
     "country": "XX",
@@ -8232,7 +8372,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8299,
+    "id": 8331,
     "name": "Super! Star – Pluto TV",
     "logo": "https://i.imgur.com/YLtqPkF.png",
     "country": "XX",
@@ -8246,7 +8386,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8300,
+    "id": 8332,
     "name": "Super! Risate – Pluto TV",
     "logo": "https://i.imgur.com/ALCbqZt.png",
     "country": "XX",
@@ -8260,7 +8400,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8301,
+    "id": 8333,
     "name": "Super! Brothers and Sisters – Pluto TV",
     "logo": "https://i.imgur.com/KSQvVye.png",
     "country": "XX",
@@ -8274,7 +8414,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8302,
+    "id": 8334,
     "name": "VH1+ Music Legends – Pluto TV",
     "logo": "https://i.imgur.com/kJ1MDVi.png",
     "country": "XX",
@@ -8288,7 +8428,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8303,
+    "id": 8335,
     "name": "VH1+ Back to 90's – Pluto TV",
     "logo": "https://i.imgur.com/vGgh3cs.png",
     "country": "XX",
@@ -8302,7 +8442,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8304,
+    "id": 8336,
     "name": "VH1+ Rock! – Pluto TV",
     "logo": "https://i.imgur.com/P1OCuFl.png",
     "country": "XX",
@@ -8316,7 +8456,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8305,
+    "id": 8337,
     "name": "VH1+ Canzoni Italiane – Pluto TV",
     "logo": "https://i.imgur.com/fpQBKP2.png",
     "country": "XX",
@@ -8330,7 +8470,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8306,
+    "id": 8338,
     "name": "VH1+ Hip Hop & Rap – Pluto TV",
     "logo": "https://i.imgur.com/k1zQpiO.png",
     "country": "XX",
@@ -8344,7 +8484,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8307,
+    "id": 8339,
     "name": "Deluxe Lounge HD – Pluto TV",
     "logo": "https://i.imgur.com/mTXgaKl.png",
     "country": "XX",
@@ -8358,7 +8498,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8308,
+    "id": 8340,
     "name": "K-Pop – Pluto TV",
     "logo": "https://i.imgur.com/9Vp4rx2.png",
     "country": "XX",
@@ -8372,7 +8512,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8309,
+    "id": 8341,
     "name": "Fireplace – Pluto TV",
     "logo": "https://i.imgur.com/csk1e76.png",
     "country": "XX",
@@ -8386,7 +8526,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8310,
+    "id": 8342,
     "name": "CBS News – Pluto TV",
     "logo": "https://i.imgur.com/ApsK6Eq.png",
     "country": "XX",
@@ -8400,7 +8540,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8311,
+    "id": 8343,
     "name": "Cucina – Pluto TV",
     "logo": "https://i.imgur.com/KsOhaOn.png",
     "country": "XX",
@@ -8414,7 +8554,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8312,
+    "id": 8344,
     "name": "Real life – Pluto TV",
     "logo": "https://i.imgur.com/FpwqJYw.png",
     "country": "XX",
@@ -8428,7 +8568,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8313,
+    "id": 8345,
     "name": "Naturescape – Pluto TV",
     "logo": "https://i.imgur.com/CGB6qiV.png",
     "country": "XX",
@@ -8442,7 +8582,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8314,
+    "id": 8346,
     "name": "Natura – Pluto TV",
     "logo": "https://i.imgur.com/Pc4gx12.png",
     "country": "XX",
@@ -8456,7 +8596,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8315,
+    "id": 8347,
     "name": "Storia – Pluto TV",
     "logo": "https://i.imgur.com/w5BYvsz.png",
     "country": "XX",
@@ -8470,7 +8610,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8316,
+    "id": 8348,
     "name": "Documentari – Pluto TV",
     "logo": "https://i.imgur.com/0jYrODf.png",
     "country": "XX",
@@ -8484,7 +8624,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8317,
+    "id": 8349,
     "name": "Viaggi – Pluto TV",
     "logo": "https://i.imgur.com/3GJg0uy.png",
     "country": "XX",
@@ -8498,7 +8638,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8318,
+    "id": 8350,
     "name": "House of Docs – Pluto TV",
     "logo": "https://i.imgur.com/pFLQ18m.png",
     "country": "XX",
@@ -8512,7 +8652,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8319,
+    "id": 8351,
     "name": "Le vite degli altri – Pluto TV",
     "logo": "https://i.imgur.com/nngMFi5.png",
     "country": "XX",
@@ -8526,7 +8666,7 @@
     "bandwidth": 3321280
   },
   {
-    "id": 8320,
+    "id": 8352,
     "name": "MAXStream",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/MAXStream.png",
     "country": "XX",
@@ -8540,7 +8680,7 @@
     "bandwidth": null
   },
   {
-    "id": 8321,
+    "id": 8353,
     "name": "Sooka Movies",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/Sooka_Movies.png",
     "country": "XX",
@@ -8554,7 +8694,7 @@
     "bandwidth": null
   },
   {
-    "id": 8322,
+    "id": 8354,
     "name": "Miramax Movie Channel",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/Miramax_Movie_Channel.png",
     "country": "XX",
@@ -8568,7 +8708,7 @@
     "bandwidth": 4909291
   },
   {
-    "id": 8323,
+    "id": 8355,
     "name": "wedotv Movies",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/wedotv_Movies.png",
     "country": "XX",
@@ -8582,7 +8722,7 @@
     "bandwidth": 3560800
   },
   {
-    "id": 8324,
+    "id": 8356,
     "name": "tvN Movies",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/tvN_Movies.png",
     "country": "XX",
@@ -8596,7 +8736,7 @@
     "bandwidth": null
   },
   {
-    "id": 8325,
+    "id": 8357,
     "name": "Celestial Movies Pinoy",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/Celestial_Movies_Pinoy.png",
     "country": "XX",
@@ -8610,7 +8750,7 @@
     "bandwidth": null
   },
   {
-    "id": 8326,
+    "id": 8358,
     "name": "探险",
     "logo": "",
     "country": "XX",
@@ -8624,7 +8764,7 @@
     "bandwidth": null
   },
   {
-    "id": 8327,
+    "id": 8359,
     "name": "贺岁电影",
     "logo": "",
     "country": "XX",
@@ -8638,7 +8778,7 @@
     "bandwidth": null
   },
   {
-    "id": 8328,
+    "id": 8360,
     "name": "金庸武侠电影 ①",
     "logo": "",
     "country": "XX",
@@ -8652,7 +8792,7 @@
     "bandwidth": null
   },
   {
-    "id": 8329,
+    "id": 8361,
     "name": "金庸武侠电影 ②",
     "logo": "",
     "country": "XX",
@@ -8666,7 +8806,7 @@
     "bandwidth": null
   },
   {
-    "id": 8330,
+    "id": 8362,
     "name": "喜剧",
     "logo": "",
     "country": "XX",
@@ -8680,7 +8820,7 @@
     "bandwidth": null
   },
   {
-    "id": 8331,
+    "id": 8363,
     "name": "悬疑",
     "logo": "",
     "country": "XX",
@@ -8694,7 +8834,7 @@
     "bandwidth": null
   },
   {
-    "id": 8332,
+    "id": 8364,
     "name": "灾难",
     "logo": "",
     "country": "XX",
@@ -8708,7 +8848,7 @@
     "bandwidth": null
   },
   {
-    "id": 8333,
+    "id": 8365,
     "name": "My Cinema",
     "logo": "https://raw.githubusercontent.com/sulthanpamenan/IPTV_Master/main/Logos/Movies/My_Cinema.png",
     "country": "XX",
