@@ -1,65 +1,77 @@
-name: Update IPTV Data & Deploy
-
+name: Validate IPTV migration (manual redirect only)
 on:
-  schedule:
-    # Runs daily at 6:00 AM UTC
-    - cron: '0 6 * * *'
-  workflow_dispatch:  # Allow manual trigger from GitHub UI
+  pull_request:
+    paths:
+      - 'migration/**'
+      - '.github/workflows/update.yml'
+  workflow_dispatch:
+    inputs:
+      publish_redirect:
+        description: 'New https://mindforgekids.io/iptv/ page verified live; publish only legacy redirect'
+        type: boolean
+        default: false
+        required: true
 
+# Daily scraping and publishing this repository are retired. No schedule.
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
+concurrency:
+  group: iptv-legacy-redirection
+  cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  validate:
     runs-on: ubuntu-latest
-    # Increased timeout: geo-block probing 10K+ streams + GitHub discovery takes time
-    timeout-minutes: 180
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
+    timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js 20
-        uses: actions/setup-node@v4
+        uses: actions/checkout@v6
         with:
-          node-version: '20'
-
-      - name: Fetch, Probe & Build IPTV Data
-        # If build fails partially (e.g. one source 404s), the script handles it
-        # and still writes output. Only a hard crash exits non-zero.
-        run: node build.js
-        # To skip stream probing (faster but includes dead streams):
-        # run: SKIP_PROBE=1 node build.js
-        env:
-          # Increase Node's default fetch timeout tolerance
-          NODE_OPTIONS: "--max-old-space-size=4096"
-
-      - name: Commit updated data
-        # continue-on-error so a git "nothing to commit" doesn't fail the deploy step
-        continue-on-error: true
+          persist-credentials: false
+      - name: Verify safe redirect payload only
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --staged --quiet || git commit -m "chore: update IPTV data [$(date -u '+%Y-%m-%d %H:%M UTC')]"
-          git push
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
+          set -euo pipefail
+          test -f migration/index.html
+          test -f migration/404.html
+          test "$(find migration -type f | wc -l)" -eq 2
+          test "$(find migration -type l | wc -l)" -eq 0
+          for file in migration/*.html; do
+            grep -Fq 'https://mindforgekids.io/iptv/' "$file"
+            if grep -Ei '\.m3u8|\.m3u|<iframe|<video|<audio|<script|http://' "$file"; then
+              echo "Unexpected media, script or insecure URL in migration page"; exit 1
+            fi
+          done
+      - name: Verify new destination responds
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_redirect && github.ref == 'refs/heads/master'
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --location --max-time 20 https://mindforgekids.io/iptv/ -o /tmp/new-directory.html
+          grep -Fq 'Free world TV &amp; educational video' /tmp/new-directory.html || grep -Fq 'Free world TV & educational video' /tmp/new-directory.html
+      - name: Upload redirect-only artifact
+        if: github.event_name == 'workflow_dispatch' && inputs.publish_redirect && github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v4
         with:
-          enablement: true
+          name: github-pages
+          path: migration/
 
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: '.'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
+  deploy-redirect:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_redirect && github.ref == 'refs/heads/master'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+      actions: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Deploy only the redirect
+        id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages
